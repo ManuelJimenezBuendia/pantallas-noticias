@@ -24,7 +24,7 @@ tipo web, a 1920×1080 o cualquier resolución 16:9). La usa la ETSII de la UPCT
   centro de la UPCT con `?escuela=`, que cambia también el color), la foto, la fecha, el
   titular, el resumen y un **QR** a la noticia completa, con la fuente. En SINC, además, la
   sección, el pie de foto, el autor y la licencia.
-- Una transición entre noticias (fundido; en pruebas, cascada y cortinilla), una barra de progreso y un contador («4 / 25»). Todo se puede
+- Una transición entre noticias (fundido; con parámetro, cascada o cortinilla), una barra de progreso y un contador («4 / 25»). Todo se puede
   cambiar con los parámetros de la dirección (ver más abajo).
 - Si el titular es largo, reduce la letra; si no cabe todo, acorta el resumen.
 - Sin conexión, la última copia guardada en el navegador; si no hay ninguna, una pantalla neutra
@@ -98,7 +98,7 @@ Anthias vuelve a cargar la página cada vez que la muestra.
 | `bucle` | — | `1`: vuelve a empezar al acabar (para verla en un navegador) |
 | `vertical` | según la ventana | `1`: pantalla vertical (retícula de 5 × 3: foto arriba, titular en medio y el resto abajo; con las dos fuentes; no admite `diseno=foto`). Si la ventana ya es vertical, se usa sola, sin el parámetro. Si es horizontal (solo se ha girado el monitor), la página se gira 90° a la derecha; `izquierda`, hacia el otro lado (si el texto sale boca abajo); `0`, siempre horizontal |
 | `escuela` | `etsii` | Logo y color del centro (los del manual de identidad). Siglas o un nombre corto (da igual con o sin tildes y mayúsculas): `etsii` o `industriales`; `etsit` o `teleco`; `etsia` o `agronomos`; `etsae` o `arquitectura`; `etsino` o `naval`; `eicm` o `caminos`; `fce` o `empresa`; `cud` o `defensa`; `doctorado`; `formacion`. Si no se reconoce, la ETSII |
-| `transicion` | `fundido` | Paso de una noticia a otra (en pruebas): `fundido` (0,6 s); `cascada`, el contenido sale subiendo y entra desde abajo, uno tras otro (foto, titular, resumen y QR; 0,55 s de salida y 1 s de entrada); `cortinilla`, el color del centro barre la foto desde el titular y, al retirarse, deja la nueva (el texto, como en la cascada). Solo se animan la opacidad y la posición, para que la Raspberry no dé tirones. No cambia la duración en Anthias |
+| `transicion` | `fundido` | Paso de una noticia a otra: `fundido` (0,6 s); `cascada`, el contenido sale subiendo y entra desde abajo, uno tras otro (foto, titular, resumen y QR; 0,55 s de salida y 1 s de entrada); `cortinilla`, el color del centro barre la foto desde el titular y, al retirarse, deja la nueva (el texto, como en la cascada). Solo se animan la opacidad y la posición, para que la Raspberry no dé tirones. No cambia la duración en Anthias |
 | `pausa`, `inicio` | — | `pausa=1` no pasa de noticia; `inicio=k` empieza en la k-ésima (para capturas) |
 
 Con más de 8 noticias, la barra de progreso es solo la de la noticia actual, con un contador
