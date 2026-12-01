@@ -42,6 +42,10 @@
     Ejemplo corto: ?categorias=ciencia,tecnologia,innova,tierra&n=3&segundos=8 (26 s)
     bucle=1                         vuelve a empezar al acabar (si no, se queda en la última,
                                     porque Anthias recarga la página cada vez que la muestra)
+    transicion=fundido              paso de una noticia a otra: fundido (por defecto), cascada (el
+                                    contenido sale subiendo y entra desde abajo, uno tras otro) o
+                                    cortinilla (el color del centro barre la foto; el texto, como
+                                    en la cascada)
     pausa=1                        no pasa de noticia (para capturas); inicio=k empieza en la k-ésima
     vertical=1 | izquierda          pantalla vertical: retícula de 5 × 3, con la foto arriba, el
                                     titular en medio y el resto abajo (no admite diseno=foto).
@@ -217,9 +221,51 @@
     font-variant-numeric: tabular-nums;
   }
 
-  /* Fundido entre noticias: cambia el contenido; los bloques de color se quedan. */
+  /* Transición entre noticias (transicion=): cambia el contenido; los bloques de color y el logo
+     se quedan. Solo se animan la opacidad y transform, que la Raspberry mueve sin tirones.
+     Estados del marco: «oculto» (sale la noticia) y «entra» (la nueva, antes de entrar).
+     Fundido (por defecto): 0,6 s. */
   .cambia { transition: opacity .6s ease; }
-  .oculto .cambia { opacity: 0; }
+  .oculto .cambia, .entra .cambia { opacity: 0; }
+  /* Al medir el texto, sin desplazamientos (cuentan en el desbordamiento del bloque). */
+  .midiendo .cambia { transform: none !important; }
+
+  /* Cascada (transicion=cascada; también el texto de la cortinilla): el contenido sale subiendo
+     y entra desde abajo, uno tras otro (--r: retraso de cada elemento); la foto entra
+     acercándose un poco. Sale en 0,55 s; entra en 1 s, ya dentro del tiempo de la noticia. */
+  .foto img { --r: 0s; }
+  .foto figcaption, .meta { --r: .1s; }
+  h1 { --r: .18s; }
+  .resumen p { --r: .26s; }
+  .qr { --r: .32s; }
+  .fuente { --r: .38s; }
+  .mueve .cambia {
+    transition: opacity .6s ease var(--r, 0s), transform .6s cubic-bezier(.2, .7, .2, 1) var(--r, 0s);
+  }
+  .mueve .oculto .cambia {
+    transform: translateY(calc(-2 * var(--u)));
+    transition: opacity .35s ease-in calc(var(--r, 0s) / 2), transform .35s ease-in calc(var(--r, 0s) / 2);
+  }
+  .mueve .entra .cambia { transform: translateY(calc(3 * var(--u))); transition: none; }
+  .mueve .oculto .foto img { transform: none; }
+  .mueve .entra .foto img { transform: scale(1.05); }
+
+  /* Cortinilla (transicion=cortinilla): un panel del color del centro barre la foto desde el
+     lado del titular (de izquierda a derecha; en vertical, de abajo arriba) y, al retirarse por
+     el otro lado, deja la nueva. El texto, como en la cascada. */
+  .cortina { display: none; }
+  .cortinilla .cortina {
+    display: block; position: absolute; inset: 0; background: var(--color);
+    transform: scaleX(0); transform-origin: right center;
+    transition: transform .55s cubic-bezier(.65, 0, .35, 1);
+  }
+  .cortinilla .oculto .cortina { transform: scaleX(1); transform-origin: left center; }
+  .cortinilla .entra .cortina { transform: scaleX(1); transition: none; }
+  .vertical.cortinilla .cortina { transform: scaleY(0); transform-origin: center top; }
+  .vertical.cortinilla .oculto .cortina { transform: scaleY(1); transform-origin: center bottom; }
+  .vertical.cortinilla .entra .cortina { transform: scaleY(1); }
+  /* Bajo la cortinilla, la foto cambia sin fundido. */
+  .cortinilla .noticia .foto .cambia { opacity: 1; transform: none; transition: none; }
 
   /* Sin noticias: el logo sobre negro. */
   .vacio { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; }
@@ -278,6 +324,13 @@ const MAX_SEGMENTOS = 8;   // con más noticias, una sola barra y un contador
 const PAUSA = params.get("pausa") === "1";
 const BUCLE = params.get("bucle") === "1";
 const INICIO = parseInt(params.get("inicio") || "0", 10) || 0;
+// Transición entre noticias: fundido (por defecto), cascada o cortinilla.
+const TRANSICION = { cascada: "cascada", cortinilla: "cortinilla", cortina: "cortinilla" }[
+  (params.get("transicion") || "").trim().toLowerCase()] || "fundido";
+if (TRANSICION !== "fundido") document.documentElement.classList.add("mueve");
+if (TRANSICION === "cortinilla") document.documentElement.classList.add("cortinilla");
+// Lo que tarda en salir una noticia, en ms (la entrada de la siguiente ya cuenta como suya).
+const SALIDA = TRANSICION === "fundido" ? 600 : 550;
 
 const raiz = document.getElementById("raiz");
 // Centro (escuela=siglas o un nombre corto; por defecto, la ETSII): cambia el logo y el color.
@@ -475,13 +528,13 @@ function ajustar(bloqueTitulo, titular, bloqueResumen, resumen) {
 }
 
 async function mostrarNoticias(noticias) {
-  const marco = crear("div", "noticia oculto");
-  // Foto
+  const marco = crear("div", "noticia entra");
+  // Foto (con la cortina de color de transicion=cortinilla encima)
   const figura = crear("figure", "bloque foto");
   const img = crear("img", "cambia");
   img.alt = "";
   const pieFoto = crear("figcaption", "cambia");
-  figura.append(img, pieFoto);
+  figura.append(img, pieFoto, crear("div", "cortina"));
   // Logo (el mismo elemento en todas las noticias: no se vuelve a cargar)
   const marca = crear("div", "bloque marca");
   marca.append(crearLogo(() => { marca.replaceChildren(); }));
@@ -523,6 +576,11 @@ async function mostrarNoticias(noticias) {
     if (noticias.length > 1) foto(siguiente(i));
     marco.classList.toggle("sin-foto", !url);
     if (url) img.src = url; else img.removeAttribute("src");
+    // Que la foto esté lista para pintarse antes de que entre (o de que se retire la cortinilla).
+    if (url) await Promise.race([img.decode().catch(() => {}), new Promise(ok => setTimeout(ok, 2000))]);
+    // La nueva noticia, en su posición de partida y sin desplazamientos mientras se mide.
+    marco.classList.remove("oculto");
+    marco.classList.add("entra", "midiendo");
     pieFoto.textContent = n.pieFoto;
     pieFoto.hidden = !n.pieFoto;
 
@@ -542,6 +600,7 @@ async function mostrarNoticias(noticias) {
     pie.replaceChildren(fuente);
     ponerQr(pie, n.enlace);
     ajustar(bloqueTitulo, titular, bloqueResumen, resumen);
+    marco.classList.remove("midiendo");
 
     const actual = PAUSA ? "pausa" : "activa";
     if (segmentos) {
@@ -553,7 +612,9 @@ async function mostrarNoticias(noticias) {
       barras[0].className = actual;
       contador.textContent = (i + 1) + " / " + noticias.length;
     }
-    marco.classList.remove("oculto");
+    // Que el navegador fije la posición de partida antes de animar la entrada.
+    void marco.offsetWidth;
+    marco.classList.remove("entra");
   }
 
   // Si cambia el tamaño de la ventana (otra resolución), se vuelve a ajustar el texto.
@@ -561,7 +622,7 @@ async function mostrarNoticias(noticias) {
 
   await mostrar();
   if (PAUSA || noticias.length < 2) return;
-  // Cada noticia dura SEGUNDOS, contando el fundido de 0,6 s. Anthias vuelve a cargar la
+  // Cada noticia dura SEGUNDOS, contando su salida (SALIDA). Anthias vuelve a cargar la
   // página cada vez que le toca: al acabar, se queda en la última. Vuelve a empezar con
   // bucle=1 o si, con una duración indicada, no hay noticias para llenarla.
   const repetir = BUCLE || (DURACION > 0 && noticias.length * SEGUNDOS < DURACION - MARGEN_CARGA);
@@ -569,11 +630,11 @@ async function mostrarNoticias(noticias) {
     setTimeout(async () => {
       if (!repetir && i === noticias.length - 1) return;
       marco.classList.add("oculto");
-      await Promise.all([foto(siguiente(i)), new Promise(ok => setTimeout(ok, 600))]);
+      await Promise.all([foto(siguiente(i)), new Promise(ok => setTimeout(ok, SALIDA))]);
       i = siguiente(i);
       await mostrar();
       programar();
-    }, Math.max(0, SEGUNDOS * 1000 - 600));
+    }, Math.max(0, SEGUNDOS * 1000 - SALIDA));
   })();
 }
 
