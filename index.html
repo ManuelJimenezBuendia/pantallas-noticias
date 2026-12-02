@@ -54,13 +54,14 @@
                                     monitor), la página se gira 90° a la derecha; con «izquierda»,
                                     hacia el otro lado (si el texto sale boca abajo). vertical=0:
                                     siempre horizontal.
-    escuela=etsii                   centro (por defecto, la ETSII): cambia el logo y el color.
+    escuela=etsii | centro=etsii    centro (por defecto, la ETSII): cambia el logo y el color
+                                    (los dos nombres valen igual; si van los dos, manda escuela).
                                     etsii, etsit, etsia, etsae, etsino, eicm, fce, cud, doctorado
                                     o formacion; o un nombre corto: industriales, teleco,
                                     agronomos, arquitectura, naval, caminos, empresa, defensa...
                                     (ver ESCUELAS). Logos de la identidad corporativa de la UPCT,
                                     en recursos/logos/.
-    solo=escuela                    con fuente=upct, solo las noticias de ese centro (las que la
+    solo=escuela | solo=centro      con fuente=upct, solo las noticias de ese centro (las que la
                                     UPCT marca con <meta name="centro">; scripts/upct.py las
                                     guarda en «centros»). Si no hay ninguna, todas las de la UPCT.
 -->
@@ -362,13 +363,13 @@ const ESCUELAS = {
   formacion: { corto: "Escuela de Formación Continua", alias: ["formacion-continua"], color: "#ff972c", tinta: "#000",
                nombre: "Escuela de Formación Continua" },
 };
-const escuelaPedida = (params.get("escuela") || "").trim().normalize("NFD")
+const escuelaPedida = (params.get("escuela") || params.get("centro") || "").trim().normalize("NFD")
   .replace(/[̀-ͯ]/g, "").toLowerCase();
 const CLAVE_ESCUELA = Object.keys(ESCUELAS).find(k => k === escuelaPedida ||
   ESCUELAS[k].alias.includes(escuelaPedida)) || "etsii";
 const ESCUELA = ESCUELAS[CLAVE_ESCUELA];
 // solo=escuela: con fuente=upct, solo las noticias de ese centro (si no hay ninguna, todas).
-const SOLO_ESCUELA = UPCT && (params.get("solo") || "").trim().toLowerCase() === "escuela";
+const SOLO_ESCUELA = UPCT && ["escuela", "centro"].includes((params.get("solo") || "").trim().toLowerCase());
 document.documentElement.style.setProperty("--color", ESCUELA.color);
 document.documentElement.style.setProperty("--tinta", ESCUELA.tinta);
 const LOGO = "recursos/logos/" + CLAVE_ESCUELA + ".svg";
