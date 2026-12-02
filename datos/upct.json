@@ -1,7 +1,52 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-01T07:46:22+00:00",
+ "actualizado": "2026-12-02T05:52:56+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-01-la-upct-inicia-con-800000-euros-su-plan-de-renovacion-y-actualizacion-de-laboratorios-docentes",
+   "titulo": "La UPCT inicia con 800.000 euros su plan de renovación y actualización de laboratorios docentes",
+   "fecha": "2026-12-01",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18632DSC_0282.JPG",
+   "pieFoto": "Estudiantes en un laboratorio docente de Ingeniería Eléctrica.",
+   "resumen": "La iniciativa se enmarca en el objetivo estratégico de ofrecer la formación más relevante, adaptada a los retos tecnológicos y a las necesidades sociales",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18632DSC_0282.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-01-crai-informa-de-la-posibilidad-de-publicar-en-acceso-abierto-y-sin-costes-en-open-research-europe",
+   "titulo": "CRAI informa de la posibilidad de publicar en acceso abierto y sin costes en Open Research Europe",
+   "fecha": "2026-12-01",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18630ORE.png",
+   "pieFoto": "Imagen promocional del Open Research Europe.",
+   "resumen": "El Centro de Recursos para el Aprendizaje y la Investigación (CRAI) de la UPCT informa en su web de que España se ha incorporado a Open Research Europe (ORE), la plataforma europea de publicación científica en acceso abierto impulsada por la Comisión Europea.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18630ORE.png"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-01-un-alumno-de-ingenieria-telematica-premio-al-mejor-tfg-de-la-catedra-primafrio-logistica-40",
+   "titulo": "Un graduado en Ingeniería Telemática, premio al mejor TFG de la Cátedra Primafrio Logística 4.0",
+   "fecha": "2026-12-01",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18629IMG_7597_.JPG",
+   "pieFoto": "Victoria Beltrán, directora de la cátedra, y Antonio Garre, director de Tecnologías de la Información de Primafrio, entregan el premio a Youssef Chelh.",
+   "resumen": "Youssef Chelh Etaibi también recibió el mes pasado el premio al mejor Trabajo Fin de Grado de la cátedra de AMC",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18629IMG_7597_.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-01-la-alta-demanda-lleva-a-la-upct-a-duplicar-las-plazas-de-la-microcredencial-sobre-apoyo-al-alumnado-con-autismo",
+   "titulo": "La alta demanda lleva a la UPCT a duplicar las plazas de la microcredencial sobre apoyo al alumnado con autismo",
+   "fecha": "2026-12-01",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18628WhatsApp%20Image%202026-12-01%20at%2012.39.07.jpeg",
+   "pieFoto": "María Eugenia Sánchez, coordinadora de Diversidad (a la izquierda) y Marta Baleriola, directora de la Unidad de Igualdad y Diversidad.",
+   "resumen": "La elevada demanda registrada durante la preinscripción de la microcredencial universitaria en Apoyo al alumnado con Trastorno del Espectro del Autismo (TEA) en la educación superior ha llevado a la UPCT a duplicar el número de plazas ofertadas para la próxima edición, que comienza este mes.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18628WhatsApp%20Image%202026-12-01%20at%2012.39.07.jpeg"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-01-nuevo-sistema-para-mejorar-la-seguridad-de-la-alimentacion-neonatal-en-el-hospital-santa-lucia",
+   "titulo": "Nuevo sistema para mejorar la seguridad de la alimentación neonatal en el Hospital Santa Lucía",
+   "fecha": "2026-12-01",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18627SAFEMILIK.png",
+   "pieFoto": "",
+   "resumen": "SafeMilk, la aplicación diseñada en la UPCT para mejorar la seguridad y la trazabilidad de la alimentación de los recién nacidos hospitalizados, ya está instalada en el Servicio de Neonatología del Hospital General Universitario Santa Lucía de Cartagena. Se trata de una herramienta que contribuye a mejorar la calidad y la seguridad de la alimentación de los neonatos.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18627SAFEMILIK.png"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-11-30-proyectos-de-recuperacion-de-agua-sostenibilidad-agricola-y-gestion-de-residuos-ganan-el-dreambig-challenge-de-talentupct",
    "titulo": "Proyectos de recuperación de agua, sostenibilidad agrícola y gestión de residuos ganan el DreamBIG Challenge de Talent+UPCT",
@@ -136,51 +181,6 @@
    "pieFoto": "María Dolores Cano junto con el galardón obtenido.",
    "resumen": "La sociedad científica IEEE Vehicular Technology Society ha distinguido el trabajo de María Dolores Cano y Antonio Guillén sobre AI aplicada a vehículos autónomos conectados",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18610IMG_9741.jpg"
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-11-23-la-catedra-de-navantia-premia-a-cinco-estudiantes-por-sus-trabajos-sobre-tecnologias-submarinas",
-   "titulo": "La cátedra de Navantia premia a cinco estudiantes por sus trabajos sobre tecnologías submarinas",
-   "fecha": "2026-11-24",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186098T7A6769.JPG",
-   "pieFoto": "Fotografía de grupo de los premiados, sus directores y quienes les han entregado las distinciones.",
-   "resumen": "Han sido distinguidos Ana Abenza Alonso, Jorge Aguirre Escarabajal, Luis Marqués Domingo, Guillermo Martínez Pérez y Fernando González del Tanago Landín",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186098T7A6769.JPG"
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-11-18-yincana-cientifico-tecnologica-en-el-fablab-para-formar-a-los-investigadores-de-bachillerato-del-simip-2027",
-   "titulo": "Yincana científico-tecnológica en el FabLab para formar a los investigadores de Bachillerato del SIMIP 2027",
-   "fecha": "2026-11-23",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18607DSC_7752.JPG",
-   "pieFoto": "Lola Ojados, del FabLab, durante la yincana.",
-   "resumen": "90 estudiantes de los IES San Isidoro, Mediterráneo e Isaac Peral, que imparten el Bachillerato de Investigación y participan en la iniciativa SIMIP que coordina la UPCT, realizaron el pasado miércoles una yincana científico-tecnológica en el laboratorio de fabricación (FabLab) de la Universidad Politécnica de Cartagena.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18607DSC_7752.JPG"
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-11-23-estudiantes-de-la-politecnica-de-cartagena-y-de-la-universidad-de-murcia-ganan-el-ciber-reto-integra-2026",
-   "titulo": "Estudiantes de la Politécnica de Cartagena y de la Universidad de Murcia ganan el Ciber Reto Integra 2026",
-   "fecha": "2026-11-23",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18606composicion%20ganadores%20mejor.png",
-   "pieFoto": "Entrega de premios a los tres equipos ganadores.",
-   "resumen": "Un equipo de la Universidad de Murcia y dos de la Politécnica de Cartagena obtuvieron los tres premios del Ciber Reto Integra 2026, cuya final se disputó el pasado viernes en la Escuela de Telecomunicación de la UPCT.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18606composicion%20ganadores%20mejor.png"
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-11-23-setecientos-estudiantes-de-veinte-centros-educativos-descubren-el-trabajo-de-las-investigadoras-con-el-programa-cientificas",
-   "titulo": "Setecientos estudiantes de veinte centros educativos descubren el trabajo de las investigadoras con el programa +Científicas",
-   "fecha": "2026-11-23",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186058T7A6666.JPG",
-   "pieFoto": "Marta Doval explicando en un laboratorio de Ingeniería Química sus investigaciones con materiales biodegradables alternativos a los plásticos.",
-   "resumen": "Alrededor de 700 estudiantes de una veintena de centros educativos de la Región de Murcia participan desde este lunes en el programa +Científicas UPCT de este curso. Esta es una iniciativa de la Unidad de Cultura Científica y de la Innovación (UCC+i) de la Universidad Politécnica de Cartagena destinada a fomentar entre los jóvenes en general, y específicamente entre las jóvenes, el estudio de las disciplinas STEM (Ciencia, Tecnología, Ingeniería y Matemáticas, por sus siglas en inglés) ofreciéndoles referentes femeninos.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186058T7A6666.JPG"
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-11-24-iluminacion-especial-de-color-violecia-por-el-25n-hasta-el-2-de-diciembre",
-   "titulo": "Iluminación violeta, lona, manifiesto, concursos y regata: concienciación contra la violencia de género por el 25N",
-   "fecha": "2026-11-23",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186048T7A9506.JPG",
-   "pieFoto": "El Rectorado iluminado de violeta y con la lona del 25N.",
-   "resumen": "La Universidad Politécnica de Cartagena ilumina de violeta su rectorado, donde también cuelga una gran lona por el 25N, desde hoy y hasta el 2 de diciembre para conmemorar el Día Internacional de la Eliminación de la Violencia contra la Mujer, que se celebra cada 25 de noviembre.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186048T7A9506.JPG"
   }
  ]
 }
