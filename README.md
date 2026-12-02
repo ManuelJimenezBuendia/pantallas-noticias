@@ -46,7 +46,8 @@ tipo web, a 1920×1080 o cualquier resolución 16:9). La usa la ETSII de la UPCT
   la UPCT pone en su página desde diciembre de 2026 (una por centro: `etsii`, `etsit`, `etsia`,
   `etsae`, `etsino`, `eicm`, `fce`, y otras como «empleo y empresas»); y, aunque ya no esté
   entre las 20, se queda con cada noticia que sea de las 20 más recientes de alguno de sus
-  centros (para `solo=escuela`). Solo hace un commit cuando
+  centros (para `solo=escuela`). Si la UPCT publica dos veces la misma noticia (mismo titular con
+  otra dirección), se queda con la más reciente. Solo hace un commit cuando
   algo ha cambiado. Si no encuentra ninguna noticia, o fallan todas las páginas de noticia que pide
   (por ejemplo, porque la UPCT ha cambiado su web), no toca los datos y la tarea falla: GitHub avisa
   por correo. Se puede lanzar a mano en la

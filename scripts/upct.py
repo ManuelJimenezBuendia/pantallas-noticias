@@ -17,6 +17,8 @@ programada de GitHub (.github/workflows/upct.yml) cada hora:
 - guarda las 20 más recientes (la página muestra 20 por defecto): las del listado y, detrás,
   las que ya tenía y han salido de él; y, además, las que han salido pero están entre las 20
   más recientes de alguno de sus centros (para la página con solo=escuela);
+- si la UPCT publica dos veces la misma noticia (mismo titular, otra dirección), se queda con la
+  más reciente (la primera del listado) y le suma los centros de la otra, si ya los tenía;
 - solo reescribe el JSON si las noticias han cambiado (así no hay un commit cada hora);
 - si no encuentra ninguna noticia en el listado, o fallan todas las páginas de noticia que ha
   pedido (la web ha cambiado o no deja leerla), no toca el JSON y termina con error para que
@@ -30,6 +32,7 @@ import re
 import sys
 import time
 import urllib.parse
+import unicodedata
 import urllib.request
 from collections import Counter
 from datetime import datetime, timezone
@@ -113,6 +116,13 @@ def fecha_iso(s):
         return ""
 
 
+def mismo_titular(titulo):
+    """Clave para reconocer una noticia publicada dos veces: el titular sin mayúsculas, tildes
+    ni signos."""
+    sin_tildes = "".join(c for c in unicodedata.normalize("NFD", titulo) if not unicodedata.combining(c))
+    return re.sub(r"[\W_]+", " ", sin_tildes.lower()).strip()
+
+
 def leer_listado():
     pagina = sin_comentarios(pedir(LISTADO))
     noticias, vistas = [], set()
@@ -131,8 +141,11 @@ def leer_listado():
             "foto": url_limpia(atributo(img.group(), "src") or "", LISTADO) if img else "",
             "pieFoto": texto(atributo(img.group(), "alt")) if img else "",
         }
-        if noticia["titulo"] and noticia["enlace"] not in vistas:  # una vez cada noticia
-            vistas.add(noticia["enlace"])
+        # Una vez cada noticia: ni la misma dirección ni el mismo titular (publicada dos veces;
+        # el listado va de la más reciente a la más antigua y se queda la primera).
+        claves = {noticia["enlace"], mismo_titular(noticia["titulo"])}
+        if noticia["titulo"] and not claves & vistas:
+            vistas |= claves
             noticias.append(noticia)
     return noticias
 
@@ -190,6 +203,7 @@ def main():
         # Dañado: se rehace con el listado; las que ya habían salido de él siguen en el historial de git.
         avisar(f"No se ha podido leer {salida} ({e}): se rehace con las noticias del listado.")
         anteriores = []
+    antes = json.dumps(anteriores, sort_keys=True)  # para ver si cambia algo (los dict se modifican)
     guardadas = {x["enlace"]: x for x in anteriores}
 
     listado = leer_listado()[:MAXIMO]
@@ -227,20 +241,27 @@ def main():
     # las que están entre las MAXIMO_CENTRO más recientes de alguno de sus centros.
     en_listado = {n["enlace"] for n in listado}
     cuenta = Counter(c for n in noticias for c in n.get("centros", []))
+    por_titular = {mismo_titular(n["titulo"]): n for n in noticias}
     for vieja in (n for n in anteriores if n["enlace"] not in en_listado):
+        repetida = por_titular.get(mismo_titular(vieja["titulo"]))
+        if repetida:  # la misma noticia con otra dirección: solo se le suman sus centros
+            if "centros" in repetida:
+                repetida["centros"] += [c for c in vieja.get("centros", []) if c not in repetida["centros"]]
+            continue
         if len(noticias) >= MAXIMO and not any(cuenta[c] < MAXIMO_CENTRO
                                                for c in vieja.get("centros", [])):
             continue
         if "centros" not in vieja:  # guardada antes de que los hubiera: se lee una vez
             vieja = leer_pagina(vieja, vieja)
         noticias.append(vieja)
+        por_titular[mismo_titular(vieja["titulo"])] = vieja
         cuenta.update(vieja.get("centros", []))
 
     if pedidas and fallos == pedidas:
         sys.exit(f"Han fallado las {fallos} páginas de noticia pedidas: ¿ha cambiado la web de la "
                  "UPCT o no deja leerla? No se tocan los datos.")
 
-    if noticias == anteriores:
+    if json.dumps(noticias, sort_keys=True) == antes:
         print(f"Sin cambios ({len(noticias)} noticias).")
         return
     datos = {"fuente": LISTADO,
