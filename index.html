@@ -24,7 +24,8 @@
   Sin parámetros, con las dos fuentes: 20 noticias de 12 s, 245 s en total (en Anthias, 245 s).
 
   Parámetros opcionales de la URL:
-    fuente=upct                     noticias de la UPCT (sin secciones: no admite categorias)
+    fuente=sinc | upct              Agencia SINC (por defecto, también sin el parámetro o con otro
+                                    valor) o noticias de la UPCT (sin secciones: no admite categorias)
     diseno=foto | mitad             foto a sangre, con el titular en un bloque abajo (foto), o foto
                                     entera, sin recortar, junto a la columna del titular (mitad,
                                     por defecto con las dos fuentes)
@@ -64,6 +65,13 @@
     solo=escuela | solo=centro      con fuente=upct, solo las noticias de ese centro (las que la
                                     UPCT marca con <meta name="centro">; scripts/upct.py las
                                     guarda en «centros»). Si no hay ninguna, todas las de la UPCT.
+    solo=etsii,empleo               o una lista, separada por comas, de lo que la UPCT pone en
+                                    <meta name="centro">: siglas o nombre corto de una escuela
+                                    (como en escuela=), «escuela» (la de escuela=), «empleo»
+                                    (Empleo y Empresas) o «internacional» (Relaciones
+                                    internacionales); también el valor completo, sin importar
+                                    mayúsculas, tildes, espacios ni guiones. El logo sigue
+                                    siendo el de escuela=.
 -->
 <style>
   @font-face {
@@ -290,7 +298,7 @@ const URL_RSS = "https://www.agenciasinc.es/feed/Noticias";
 const URL_UPCT = "datos/upct.json";
 
 const params = new URLSearchParams(location.search);
-// Fuente: SINC (por defecto) o la UPCT.
+// Fuente: SINC (fuente=sinc o por defecto: sin el parámetro o con cualquier otro valor) o la UPCT.
 const UPCT = (params.get("fuente") || "").trim().toLowerCase() === "upct";
 const CLAVE_CACHE = UPCT ? "noticias_upct" : "noticias_sinc";
 // Valores por defecto, con las dos fuentes: 20 noticias de 12 s, 245 s (20 × 12 y 5 de carga).
@@ -368,8 +376,9 @@ const escuelaPedida = (params.get("escuela") || params.get("centro") || "").trim
 const CLAVE_ESCUELA = Object.keys(ESCUELAS).find(k => k === escuelaPedida ||
   ESCUELAS[k].alias.includes(escuelaPedida)) || "etsii";
 const ESCUELA = ESCUELAS[CLAVE_ESCUELA];
-// solo=escuela: con fuente=upct, solo las noticias de ese centro (si no hay ninguna, todas).
-const SOLO_ESCUELA = UPCT && ["escuela", "centro"].includes((params.get("solo") || "").trim().toLowerCase());
+// solo=: con fuente=upct, solo las noticias de esos centros (si no hay ninguna, todas): «escuela»
+// (o «centro»), la de escuela=, o una lista separada por comas (ver comparableCentro).
+const TEXTO_SOLO = UPCT ? (params.get("solo") || "").trim() : "";
 document.documentElement.style.setProperty("--color", ESCUELA.color);
 document.documentElement.style.setProperty("--tinta", ESCUELA.tinta);
 const LOGO = "recursos/logos/" + CLAVE_ESCUELA + ".svg";
@@ -384,6 +393,26 @@ function textoPlano(s) {
 }
 const aHttps = u => (u || "").replace(/^http:\/\//i, "https://");
 const normalizar = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+
+// Centros de la UPCT que no son escuelas, con un nombre corto (en <meta name="centro"> van
+// como «Empleo y Empresas» y «Relaciones internacionales»).
+const OTROS_CENTROS = {
+  empleo: "empleoyempresas",
+  internacional: "relacionesinternacionales", internacionales: "relacionesinternacionales",
+  rrii: "relacionesinternacionales",
+};
+// Forma comparable de un centro: sin mayúsculas, tildes, espacios ni signos; las siglas o el
+// nombre corto de una escuela (como en escuela=) pasan a su clave; «escuela» o «centro», la de
+// escuela=.
+function comparableCentro(s) {
+  const n = normalizar(String(s || "")).trim();
+  if (n === "escuela" || n === "centro") return CLAVE_ESCUELA;
+  const escuela = Object.keys(ESCUELAS).find(k => k === n || ESCUELAS[k].alias.includes(n));
+  if (escuela) return escuela;
+  const compacto = n.replace(/[^a-z0-9]/g, "");
+  return OTROS_CENTROS[compacto] || compacto;
+}
+const SOLO_CENTROS = TEXTO_SOLO ? TEXTO_SOLO.split(",").map(comparableCentro).filter(Boolean) : [];
 
 function crear(etiqueta, clase, texto) {
   const e = document.createElement(etiqueta);
@@ -470,8 +499,8 @@ async function leerUpct() {
 }
 
 function elegir(noticias) {
-  if (SOLO_ESCUELA) {
-    const suyas = noticias.filter(n => (n.centros || []).includes(CLAVE_ESCUELA));
+  if (SOLO_CENTROS.length) {
+    const suyas = noticias.filter(n => (n.centros || []).some(c => SOLO_CENTROS.includes(comparableCentro(c))));
     if (suyas.length) noticias = suyas;
   }
   const buscadas = UPCT ? [] : CATEGORIAS.map(normalizar);

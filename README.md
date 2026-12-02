@@ -94,7 +94,7 @@ Anthias vuelve a cargar la página cada vez que la muestra.
 ## Parámetros (opcionales, en la dirección)
 | Parámetro | Por defecto | Uso |
 |---|---|---|
-| `fuente` | SINC | `upct`: noticias de la UPCT |
+| `fuente` | `sinc` | `sinc`: Agencia SINC (lo mismo que sin el parámetro); `upct`: noticias de la UPCT |
 | `diseno` | `mitad` | `foto`: foto a sangre (a pantalla completa), con el titular en un bloque de 2 × 2 módulos abajo; `mitad`: foto entera, sin recortar, junto a la columna del titular |
 | `categorias` | todas | Solo SINC. Secciones separadas por comas: `Ciencia`, `Tecnología`, `Innova`, `Tierra`, `Salud`, `Sociedad` (da igual con o sin tildes y mayúsculas); `todas` para no filtrar |
 | `segundos` | `12` | Segundos por noticia (mínimo 4) |
@@ -103,7 +103,7 @@ Anthias vuelve a cargar la página cada vez que la muestra.
 | `bucle` | — | `1`: vuelve a empezar al acabar (para verla en un navegador) |
 | `vertical` | según la ventana | `1`: pantalla vertical (retícula de 5 × 3: foto arriba, titular en medio y el resto abajo; con las dos fuentes; no admite `diseno=foto`). Si la ventana ya es vertical, se usa sola, sin el parámetro. Si es horizontal (solo se ha girado el monitor), la página se gira 90° a la derecha; `izquierda`, hacia el otro lado (si el texto sale boca abajo); `0`, siempre horizontal |
 | `escuela` o `centro` | `etsii` | Logo y color del centro (los dos nombres valen igual; si van los dos, manda `escuela`); los del manual de identidad. Siglas o un nombre corto (da igual con o sin tildes y mayúsculas): `etsii` o `industriales`; `etsit` o `teleco`; `etsia` o `agronomos`; `etsae` o `arquitectura`; `etsino` o `naval`; `eicm` o `caminos`; `fce` o `empresa`; `cud` o `defensa`; `doctorado`; `formacion`. Si no se reconoce, la ETSII |
-| `solo` | — | `escuela` (o `centro`): con `fuente=upct`, solo las noticias del centro de `escuela` (por defecto, la ETSII), según las marca la UPCT. Si no hay ninguna, todas las de la UPCT. Solo las que han pasado por el listado general de la UPCT desde que la tarea las guarda; las que solo salen en la web del centro, no |
+| `solo` | — | Con `fuente=upct`, solo las noticias de esos centros, según las marca la UPCT (`<meta name="centro">`). `escuela` (o `centro`): el de `escuela` (por defecto, la ETSII). O una lista separada por comas: siglas o nombre corto de una escuela (como en `escuela`), `escuela`, `empleo` (Empleo y Empresas) o `internacional` (Relaciones internacionales), o el valor completo (da igual mayúsculas, tildes, espacios o guiones): `solo=etsii,empleo`. El logo sigue siendo el de `escuela`. Si no hay ninguna, todas las de la UPCT. Solo las que han pasado por el listado general de la UPCT desde que la tarea las guarda; las que solo salen en la web del centro, no |
 | `transicion` | `fundido` | Paso de una noticia a otra: `fundido` (0,6 s); `cascada`, el contenido sale subiendo y entra desde abajo, uno tras otro (foto, titular, resumen y QR; 0,55 s de salida y 1 s de entrada); `cortinilla`, el color del centro barre la foto desde el titular y, al retirarse, deja la nueva (el texto, como en la cascada). Solo se animan la opacidad y la posición, para que la Raspberry no dé tirones. No cambia la duración en Anthias |
 | `pausa`, `inicio` | — | `pausa=1` no pasa de noticia; `inicio=k` empieza en la k-ésima (para capturas) |
 
@@ -124,6 +124,7 @@ Ejemplos:
 | `…/` | 20 de SINC, de todas las secciones, 12 s | **245 s** |
 | `…/?fuente=upct` | 20 de la UPCT, 12 s | **245 s** |
 | `…/?fuente=upct&solo=escuela&duracion=65` | 5 de la UPCT marcadas como de la ETSII (si hay menos, se repiten), 12 s | 65 s |
+| `…/?fuente=upct&solo=etsii,empleo&duracion=125` | 10 de la UPCT de la ETSII o de Empleo y Empresas, 12 s | 125 s |
 | `…/?duracion=305` | 25 de SINC, de todas las secciones, 12 s | 305 s (5 min) |
 | `…/?duracion=125` | 10 de SINC, de todas las secciones, 12 s | 125 s |
 | `…/?categorias=ciencia,tierra&segundos=10&duracion=125` | 12 de Ciencia y Tierra, 10 s | 125 s |
