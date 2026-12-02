@@ -1,13 +1,32 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-02T05:52:56+00:00",
+ "actualizado": "2026-12-02T12:05:30+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-02-mas-de-dos-mil-euros-en-premios-en-el-sexto-core-challenge-upct-para-estudiantes-y-recien-egresados-emprendedores",
+   "titulo": "Más de dos mil euros en premios en el sexto CORE Challenge UPCT para estudiantes y recién egresados emprendedores",
+   "fecha": "2026-12-02",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18634DSC06554.JPG",
+   "pieFoto": "Ganadores de la segunda edición del programa CORE.",
+   "centros": [
+    "etsia",
+    "etsii",
+    "etsit",
+    "etsino",
+    "fce",
+    "eicm",
+    "etsae"
+   ],
+   "resumen": "El Vicerrectorado de Economía y Planificación, a través de la Oficina de Emprendimiento y Mecenazgo y en colaboración con el Instituto de Fomento, convoca la sexta edición del CORE Challenge UPCT, un nuevo reto para estudiantes que reparte más de dos mil euros en premios a los mejores ideas de negocio.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18634DSC06554.JPG"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-01-la-upct-inicia-con-800000-euros-su-plan-de-renovacion-y-actualizacion-de-laboratorios-docentes",
    "titulo": "La UPCT inicia con 800.000 euros su plan de renovación y actualización de laboratorios docentes",
    "fecha": "2026-12-01",
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18632DSC_0282.JPG",
    "pieFoto": "Estudiantes en un laboratorio docente de Ingeniería Eléctrica.",
+   "centros": [],
    "resumen": "La iniciativa se enmarca en el objetivo estratégico de ofrecer la formación más relevante, adaptada a los retos tecnológicos y a las necesidades sociales",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18632DSC_0282.JPG"
   },
@@ -17,6 +36,7 @@
    "fecha": "2026-12-01",
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18630ORE.png",
    "pieFoto": "Imagen promocional del Open Research Europe.",
+   "centros": [],
    "resumen": "El Centro de Recursos para el Aprendizaje y la Investigación (CRAI) de la UPCT informa en su web de que España se ha incorporado a Open Research Europe (ORE), la plataforma europea de publicación científica en acceso abierto impulsada por la Comisión Europea.",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18630ORE.png"
   },
@@ -26,6 +46,9 @@
    "fecha": "2026-12-01",
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18629IMG_7597_.JPG",
    "pieFoto": "Victoria Beltrán, directora de la cátedra, y Antonio Garre, director de Tecnologías de la Información de Primafrio, entregan el premio a Youssef Chelh.",
+   "centros": [
+    "etsit"
+   ],
    "resumen": "Youssef Chelh Etaibi también recibió el mes pasado el premio al mejor Trabajo Fin de Grado de la cátedra de AMC",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18629IMG_7597_.JPG"
   },
@@ -35,6 +58,7 @@
    "fecha": "2026-12-01",
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18628WhatsApp%20Image%202026-12-01%20at%2012.39.07.jpeg",
    "pieFoto": "María Eugenia Sánchez, coordinadora de Diversidad (a la izquierda) y Marta Baleriola, directora de la Unidad de Igualdad y Diversidad.",
+   "centros": [],
    "resumen": "La elevada demanda registrada durante la preinscripción de la microcredencial universitaria en Apoyo al alumnado con Trastorno del Espectro del Autismo (TEA) en la educación superior ha llevado a la UPCT a duplicar el número de plazas ofertadas para la próxima edición, que comienza este mes.",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18628WhatsApp%20Image%202026-12-01%20at%2012.39.07.jpeg"
   },
@@ -44,6 +68,9 @@
    "fecha": "2026-12-01",
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18627SAFEMILIK.png",
    "pieFoto": "",
+   "centros": [
+    "etsii"
+   ],
    "resumen": "SafeMilk, la aplicación diseñada en la UPCT para mejorar la seguridad y la trazabilidad de la alimentación de los recién nacidos hospitalizados, ya está instalada en el Servicio de Neonatología del Hospital General Universitario Santa Lucía de Cartagena. Se trata de una herramienta que contribuye a mejorar la calidad y la seguridad de la alimentación de los neonatos.",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18627SAFEMILIK.png"
   },
@@ -53,6 +80,7 @@
    "fecha": "2026-11-30",
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18625premiados%20challenge.jpg",
    "pieFoto": "Los equipos premiados junto a los organizadores del evento.",
+   "centros": [],
    "resumen": "Los equipos DustyShield, Terranova y Magnatie ganaron el pasado jueves el DreamBIG Challenge celebrado en la UPCT con motivo del Talent+FORUM e impulsado por la Fundación Vertex Bioenergy en colaboración con Imagine Creative Center, la Fundación Princesa de Girona y la Universidad Politécnica de Cartagena.",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18625premiados%20challenge.jpg"
   },
@@ -62,6 +90,11 @@
    "fecha": "2026-11-30",
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186138T7A6783.JPG",
    "pieFoto": "Los ocho estudiantes, antes de partir, en el Espacio Coworking de la UPCT.",
+   "centros": [
+    "etsii",
+    "etsit",
+    "etsino"
+   ],
    "resumen": "Aterrizaron este domingo para realizar una estancia de una semana con formación en emprendimiento y contacto con inversores",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186138T7A6783.JPG"
   },
@@ -71,6 +104,11 @@
    "fecha": "2026-11-27",
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_1862420261127%20Visita_Astondoa_2026.jpg",
    "pieFoto": "",
+   "centros": [
+    "etsino",
+    "fce",
+    "etsae"
+   ],
    "resumen": "Estudiantes de tercer curso del Grado en Arquitectura Naval e Ingeniería de Sistemas Marinos han visitado las instalaciones de Astilleros Astondoa, en Santa Pola, para conocer de primera mano las distintas fases del proceso de construcción de yates.",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_1862420261127%20Visita_Astondoa_2026.jpg"
   },
@@ -80,8 +118,12 @@
    "fecha": "2026-11-27",
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18623Carmen%20Garcia%20H.jpeg",
    "pieFoto": "",
+   "centros": [
+    "etsii",
+    "etsit"
+   ],
    "resumen": "El Trabajo Fin de Grado de Carmen García Martínez-Urrea, graduada en Ingeniería Química por la Universidad Politécnica de Cartagena (UPCT), ha conseguido el Premio Iberquimia 2026 a la Excelencia en I+D por una investigación que propone mejorar la resistencia y durabilidad de equipos utilizados en la industria química mediante la selección de materiales más adecuados.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18623Carmen%20Garcia.jpeg"
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18623Carmen%20Garcia%20H.jpeg"
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-11-27-nuevo-sistema-para-mejorar-la-seguridad-de-la-alimentacion-neonatal-en-el-hospital-santa-lucia",
@@ -89,6 +131,7 @@
    "fecha": "2026-11-27",
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18622SAFEMILIK%2001.jpg",
    "pieFoto": "",
+   "centros": [],
    "resumen": "SafeMilk, la aplicación diseñada para mejorar la seguridad y la trazabilidad de la alimentación de los recién nacidos hospitalizados, ha sido entregada e instalada este viernes en el Servicio de Neonatología del Hospital General Universitario Santa Lucía de Cartagena.",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18622SAFEMILIK%2001.jpg"
   },
@@ -98,6 +141,9 @@
    "fecha": "2026-11-27",
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18621118727.11.2026--%C2%A0Graduacion-Ingenieria-de-minas-y-energia-1.jpg",
    "pieFoto": "",
+   "centros": [
+    "eicm"
+   ],
    "resumen": "La Escuela de Caminos y Minas de la UPCT ha celebrado este viernes la graduación de la XV promoción del grado en Ingeniería de Recursos Minerales y Energía y de la V promoción del Máster Universitario en Ingeniería de Minas. El acto, celebrado en el Paraninfo de la Universidad, ha estado presidido por el rector, Mathieu Kessler.",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18621118727.11.2026--%C2%A0Graduacion-Ingenieria-de-minas-y-energia-1.jpg"
   },
@@ -107,6 +153,9 @@
    "fecha": "2026-11-27",
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18620Lidia%20Amat1.jpg",
    "pieFoto": "La estudiante Lidia Amat frente a un castillete en el Campus Alfonso XIII",
+   "centros": [
+    "eicm"
+   ],
    "resumen": "Lidia Amat Busquier, la estudiante del grado en Recursos Minerales y Energía con mejor expediente académico de primer curso de la UPCT durante el curso 2025-2026, ha conseguido una de las becas Santander, un reconocimiento que premia el talento, el esfuerzo y la excelencia académica.",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18620Lidia%20Amat1.jpg"
   },
@@ -117,7 +166,8 @@
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18619WhatsApp%20Image%202026-11-26%20at%2013.06.57.jpeg",
    "pieFoto": "",
    "resumen": "La Regata de Dragones contra la Violencia de Género ha comenzado hoy con un minuto de silencio en memoria de Verónica, la mujer de 32 años asesinada ayer en Bullas, coincidiendo con el Día Internacional de la Eliminación de la Violencia contra las Mujeres.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18619WhatsApp%20Image%202026-11-26%20at%2013.06.57.jpeg"
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18619WhatsApp%20Image%202026-11-26%20at%2013.06.57.jpeg",
+   "centros": []
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-11-26-catorce-equipos-reman-contra-la-violencia-de-genero-en-la-iii-regata-de-dragones",
@@ -126,7 +176,8 @@
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18618regata%20dragones.jpeg",
    "pieFoto": "Una de las carreras que se han disputado hoy.",
    "resumen": "La Unidad de Igualdad y Diversidad de la UPCT, en colaboración con el Servicio de Deportes, ha organizado hoy la tercera edición de la Regata de Dragones contra la Violencia de Género, celebrada esta mañana en la Cola de Ballena y que se ha iniciado con un minuto de silencio por la mujer asesinada ayer en Bullas.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18618regata%20dragones.jpeg"
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18618regata%20dragones.jpeg",
+   "centros": []
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-11-26-talentforum-reune-a-un-centenar-de-estudiantes-investigadores-y-emprendedores-en-tecnologias-verdes",
@@ -135,7 +186,8 @@
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186178T7A6927.JPG",
    "pieFoto": "La vicerrectora Maté junto a José María Moncasi, Juanma Revuelta y Xavier Verdaguer, tras la presentación del evento.",
    "resumen": "La tercera edición de este encuentro para promover el emprendimiento ha fomentado el intercambio de ideas y proyectos con mesas temáticas",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186178T7A6927.JPG"
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186178T7A6927.JPG",
+   "centros": []
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-11-25-la-upct-premia-la-creatividad-que-conciencia-contra-la-violencia-de-genero-a-traves-de-las-palabras-las-imagenes-y-el-audio",
@@ -144,7 +196,10 @@
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18615composicion.png",
    "pieFoto": "Composición con las tres fotografías premiadas.",
    "resumen": "Hoy, 25N, se han dado a conocer los ganadores de los concursos de fotografía, microrrelatos y podcast",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18615composicion.png"
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18615composicion.png",
+   "centros": [
+    "etsae"
+   ]
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-11-25-la-comunidad-universitaria-muestra-su-compromiso-contra-la-violencia-de-genero-por-el-25n",
@@ -153,7 +208,8 @@
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18614composicion.png",
    "pieFoto": "Fotografías de la lectura del manifiesto en los tres campus y el Rectorado.",
    "resumen": "El manifiesto de CRUE se ha leído simultáneamente en los tres campus y en el Rectorado",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18614composicion.png"
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18614composicion.png",
+   "centros": []
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-11-25-estudiantes-de-ingenieria-de-recursos-minerales-visitan-una-cantera-de-yesos-en-almeria",
@@ -162,7 +218,10 @@
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18612WhatsApp%20Image%202026-11-24%20at%2017.52.23%20%284%29.jpeg",
    "pieFoto": "Los estudiantes en el frente de explotación de la cantera 'Marylen', antes de presenciar una voladura controlada.",
    "resumen": "Estudiantes de distintos cursos del grado en Recursos Minerales y Energía realizaron ayer una visita técnica a la cantera de yesos «Marylen», operada por el Grupo Torralba en el término municipal de Sorbas (Almería), con motivo de las actividades organizadas esta semana por Santa Bárbara, patrona de la minería.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18612WhatsApp%20Image%202026-11-24%20at%2017.52.23%20%284%29.jpeg"
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18612WhatsApp%20Image%202026-11-24%20at%2017.52.23%20%284%29.jpeg",
+   "centros": [
+    "eicm"
+   ]
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-11-24-la-politecnica-de-riga-acoge-la-semana-de-revision-anual-de-eut",
@@ -171,16 +230,8 @@
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18611WhatsApp%20Image%202026-11-24%20at%2013.34.18%20%281%29.jpeg",
    "pieFoto": "Representantes de la UPCT, esta semana en la RTU.",
    "resumen": "La Universidad Técnica de Riga (RTU) acoge desde ayer la Semana de Revisión Anual de EUt+, reuniendo a representantes de la alianza de Universidades Tecnológicas Europeas (EUt+) en el Campus de Ķīpsala para reflexionar sobre el progreso en las áreas clave de actividad de la alianza y debatir las prioridades para el próximo año.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18611WhatsApp%20Image%202026-11-24%20at%2013.34.18%20%281%29.jpeg"
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-11-24-la-mejor-publicacion-sobre-transporte-terrestre-de-los-ultimos-cinco-anos-premio-internacional-a-investigadores-de-la-upct",
-   "titulo": "La mejor publicación sobre transporte terrestre de los últimos cinco años: premio internacional a investigadores de la UPCT",
-   "fecha": "2026-11-24",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18610IMG_9741.jpg",
-   "pieFoto": "María Dolores Cano junto con el galardón obtenido.",
-   "resumen": "La sociedad científica IEEE Vehicular Technology Society ha distinguido el trabajo de María Dolores Cano y Antonio Guillén sobre AI aplicada a vehículos autónomos conectados",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18610IMG_9741.jpg"
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18611WhatsApp%20Image%202026-11-24%20at%2013.34.18%20%281%29.jpeg",
+   "centros": []
   }
  ]
 }
