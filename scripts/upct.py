@@ -9,8 +9,14 @@ programada de GitHub (.github/workflows/upct.yml) cada hora:
   primer párrafo) y la foto mediana (1200x800). Las que ya estaban no se vuelven a pedir, pero
   se les ponen el titular, la fecha y el pie de foto del listado (por si la UPCT los corrige); si
   ha cambiado la foto, sí se vuelve a pedir su página;
+- de cada noticia guarda también sus centros (`centros`), de las etiquetas
+  <meta name="centro" content="etsii"> que la UPCT pone en su página, una por centro (desde el
+  01/12/2026, también en las antiguas; valores en minúsculas: etsii, etsit, etsia, etsae,
+  etsino, eicm, fce y otros, como «empleo y empresas»). Las que ya tenía sin ese dato se leen
+  otra vez una sola vez;
 - guarda las 20 más recientes (la página muestra 20 por defecto): las del listado y, detrás,
-  las que ya tenía y han salido de él;
+  las que ya tenía y han salido de él; y, además, las que han salido pero están entre las 20
+  más recientes de alguno de sus centros (para la página con solo=escuela);
 - solo reescribe el JSON si las noticias han cambiado (así no hay un commit cada hora);
 - si no encuentra ninguna noticia en el listado, o fallan todas las páginas de noticia que ha
   pedido (la web ha cambiado o no deja leerla), no toca el JSON y termina con error para que
@@ -25,11 +31,13 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+from collections import Counter
 from datetime import datetime, timezone
 
 LISTADO = "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2"
 AGENTE = "pantallas-noticias/1.0"
 MAXIMO = 20       # noticias que se guardan: el listado trae unas 13, el resto son anteriores
+MAXIMO_CENTRO = 20  # y, además, las 20 más recientes de cada centro
 PAUSA = 1.0       # segundos entre peticiones, para no cargar la web
 MESES = {m: i + 1 for i, m in enumerate("ene feb mar abr may jun jul ago sep oct nov dic".split())}
 MESES.update({"jan": 1, "apr": 4, "aug": 8, "dec": 12})
@@ -80,6 +88,18 @@ def meta(pagina, nombre):
         if (atributo(etiqueta, "name") or "").lower() == nombre:
             return atributo(etiqueta, "content") or ""
     return ""
+
+
+def centros(pagina):
+    """Centros de la noticia: los de todas sus <meta name="centro" content="…">, en minúsculas
+    y sin repetir; [] si no tiene."""
+    vistos = []
+    for etiqueta in re.findall(r"<meta\b[^>]*>", pagina, re.I):
+        if (atributo(etiqueta, "name") or "").lower() == "centro":
+            c = texto(atributo(etiqueta, "content")).lower()
+            if c and c not in vistos:
+                vistos.append(c)
+    return vistos
 
 
 def fecha_iso(s):
@@ -140,6 +160,7 @@ def completar(noticia):
     """Resumen y foto mediana, de la página de la noticia."""
     pagina = pedir(noticia["enlace"])
     limpia = sin_comentarios(pagina)
+    noticia["centros"] = centros(limpia)
     noticia["resumen"] = texto(meta(limpia, "description"))
     if not noticia["resumen"]:
         # Sin entradilla: el primer párrafo con texto del cuerpo de la noticia.
@@ -175,31 +196,49 @@ def main():
     if not listado:
         sys.exit("No se ha encontrado ninguna noticia en el listado: ¿ha cambiado la web de la UPCT?")
 
-    noticias, pedidas, fallos = [], 0, 0
-    for noticia in listado:
-        guardada = guardadas.get(noticia["enlace"])
-        if guardada and (not noticia["foto"] or noticia["foto"] == guardada.get("foto")):
-            # Ya se tenía: no se pide su página otra vez, pero se le ponen los datos del listado.
-            noticias.append(guardada | {k: v for k, v in noticia.items() if v})
-            continue
+    pedidas = fallos = 0
+
+    def leer_pagina(noticia, guardada=None):
+        """La noticia con los datos de su página; si falla, la guardada (o None)."""
+        nonlocal pedidas, fallos
         time.sleep(PAUSA)
         pedidas += 1
         try:
-            noticias.append(completar(noticia))
+            return completar(dict(noticia))
         except Exception as e:  # una noticia que falla no para el resto (se reintenta en la próxima)
             fallos += 1
             avisar(f"{noticia['enlace']}: {e}")
-            if guardada:  # había cambiado la foto: se queda como estaba
-                noticias.append(guardada)
+            return guardada
+
+    noticias = []
+    for noticia in listado:
+        guardada = guardadas.get(noticia["enlace"])
+        if (guardada and "centros" in guardada
+                and (not noticia["foto"] or noticia["foto"] == guardada.get("foto"))):
+            # Ya se tenía: no se pide su página otra vez, pero se le ponen los datos del listado.
+            noticias.append(guardada | {k: v for k, v in noticia.items() if v})
+            continue
+        # Nueva, con otra foto o sin los centros (guardada antes de que los hubiera).
+        leida = leer_pagina(noticia, guardada)
+        if leida:
+            noticias.append(leida)
+
+    # Detrás, las que ya se tenían y han salido del listado: hasta llegar a MAXIMO y, después,
+    # las que están entre las MAXIMO_CENTRO más recientes de alguno de sus centros.
+    en_listado = {n["enlace"] for n in listado}
+    cuenta = Counter(c for n in noticias for c in n.get("centros", []))
+    for vieja in (n for n in anteriores if n["enlace"] not in en_listado):
+        if len(noticias) >= MAXIMO and not any(cuenta[c] < MAXIMO_CENTRO
+                                               for c in vieja.get("centros", [])):
+            continue
+        if "centros" not in vieja:  # guardada antes de que los hubiera: se lee una vez
+            vieja = leer_pagina(vieja, vieja)
+        noticias.append(vieja)
+        cuenta.update(vieja.get("centros", []))
 
     if pedidas and fallos == pedidas:
         sys.exit(f"Han fallado las {fallos} páginas de noticia pedidas: ¿ha cambiado la web de la "
                  "UPCT o no deja leerla? No se tocan los datos.")
-
-    # Detrás, las que ya se tenían y han salido del listado, hasta llegar a MAXIMO.
-    en_listado = {n["enlace"] for n in listado}
-    salidas = [n for n in anteriores if n["enlace"] not in en_listado]
-    noticias += salidas[:max(0, MAXIMO - len(noticias))]
 
     if noticias == anteriores:
         print(f"Sin cambios ({len(noticias)} noticias).")

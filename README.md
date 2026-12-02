@@ -41,7 +41,12 @@ tipo web, a 1920×1080 o cualquier resolución 16:9). La usa la ETSII de la UPCT
   tenía actualiza el titular, la fecha y el pie de foto con los del listado (y, si ha cambiado la
   foto, vuelve a leer la noticia). En
   [`datos/upct.json`](datos/upct.json), que es lo que lee la página, guarda las 20 más recientes:
-  las del listado (unas 13) y, detrás, las que ya tenía y han salido de él. Solo hace un commit cuando
+  las del listado (unas 13) y, detrás, las que ya tenía y han salido de él. De cada noticia guarda
+  también sus **centros** (`centros`), de las etiquetas `<meta name="centro" content="etsii">` que
+  la UPCT pone en su página desde diciembre de 2026 (una por centro: `etsii`, `etsit`, `etsia`,
+  `etsae`, `etsino`, `eicm`, `fce`, y otras como «empleo y empresas»); y, aunque ya no esté
+  entre las 20, se queda con cada noticia que sea de las 20 más recientes de alguno de sus
+  centros (para `solo=escuela`). Solo hace un commit cuando
   algo ha cambiado. Si no encuentra ninguna noticia, o fallan todas las páginas de noticia que pide
   (por ejemplo, porque la UPCT ha cambiado su web), no toca los datos y la tarea falla: GitHub avisa
   por correo. Se puede lanzar a mano en la
@@ -98,6 +103,7 @@ Anthias vuelve a cargar la página cada vez que la muestra.
 | `bucle` | — | `1`: vuelve a empezar al acabar (para verla en un navegador) |
 | `vertical` | según la ventana | `1`: pantalla vertical (retícula de 5 × 3: foto arriba, titular en medio y el resto abajo; con las dos fuentes; no admite `diseno=foto`). Si la ventana ya es vertical, se usa sola, sin el parámetro. Si es horizontal (solo se ha girado el monitor), la página se gira 90° a la derecha; `izquierda`, hacia el otro lado (si el texto sale boca abajo); `0`, siempre horizontal |
 | `escuela` | `etsii` | Logo y color del centro (los del manual de identidad). Siglas o un nombre corto (da igual con o sin tildes y mayúsculas): `etsii` o `industriales`; `etsit` o `teleco`; `etsia` o `agronomos`; `etsae` o `arquitectura`; `etsino` o `naval`; `eicm` o `caminos`; `fce` o `empresa`; `cud` o `defensa`; `doctorado`; `formacion`. Si no se reconoce, la ETSII |
+| `solo` | — | `escuela`: con `fuente=upct`, solo las noticias del centro de `escuela` (por defecto, la ETSII), según las marca la UPCT. Si no hay ninguna, todas las de la UPCT. Solo las que han pasado por el listado general de la UPCT desde que la tarea las guarda; las que solo salen en la web del centro, no |
 | `transicion` | `fundido` | Paso de una noticia a otra: `fundido` (0,6 s); `cascada`, el contenido sale subiendo y entra desde abajo, uno tras otro (foto, titular, resumen y QR; 0,55 s de salida y 1 s de entrada); `cortinilla`, el color del centro barre la foto desde el titular y, al retirarse, deja la nueva (el texto, como en la cascada). Solo se animan la opacidad y la posición, para que la Raspberry no dé tirones. No cambia la duración en Anthias |
 | `pausa`, `inicio` | — | `pausa=1` no pasa de noticia; `inicio=k` empieza en la k-ésima (para capturas) |
 
@@ -109,13 +115,15 @@ siguiente contenido. Con `n`, al acabar se queda en la última. El RSS de SINC t
 Innova publican muy pocas: filtrando solo esas, salen pocas noticias y algunas de hace semanas.
 De la UPCT se guardan las 20 más recientes: las del listado de actualidad (unas 13, de unos
 cuatro días) y las anteriores que ya tenía la tarea. Si hay menos de 20, la página vuelve a
-empezar para llenar la duración.
+empezar para llenar la duración. Con `solo=escuela` suele haber pocas (las de un centro son una
+parte pequeña de las de la UPCT): conviene una duración corta para que no se repitan mucho.
 
 Ejemplos:
 | Dirección | Noticias | Duración en Anthias |
 |---|---|---|
 | `…/` | 20 de SINC, de todas las secciones, 12 s | **245 s** |
 | `…/?fuente=upct` | 20 de la UPCT, 12 s | **245 s** |
+| `…/?fuente=upct&solo=escuela&duracion=65` | 5 de la UPCT marcadas como de la ETSII (si hay menos, se repiten), 12 s | 65 s |
 | `…/?duracion=305` | 25 de SINC, de todas las secciones, 12 s | 305 s (5 min) |
 | `…/?duracion=125` | 10 de SINC, de todas las secciones, 12 s | 125 s |
 | `…/?categorias=ciencia,tierra&segundos=10&duracion=125` | 12 de Ciencia y Tierra, 10 s | 125 s |
