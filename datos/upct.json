@@ -1,7 +1,19 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-02T12:28:36+00:00",
+ "actualizado": "2026-12-03T07:40:01+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-03-de-once-dias-en-coma-por-una-hemorragia-cerebral-a-estudiar-ingenieria-mecanica-",
+   "titulo": "De once días en coma por una hemorragia cerebral a estudiar Ingeniería Mecánica",
+   "fecha": "2026-12-03",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18616Jose%20Juan%20Carrasco%20WEB.png",
+   "pieFoto": "José Juan Carrasco en un pasillo exterior de la Escuela de Industriales de la UPCT",
+   "centros": [
+    "etsii"
+   ],
+   "resumen": "Un fuerte dolor de cabeza cambió su vida a los 16 años. En 2023, José Juan Carrasco sufrió una hemorragia cerebral que lo mantuvo once días en coma. Cuando despertó, necesitaba ayuda para respirar y moverse. Apenas podía hablar. Tres años después, estudia Ingeniería Mecánica en la Universidad Politécnica de Cartagena, la carrera que siempre quiso cursar, y forma parte del equipo de competición Formula Student.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18616Jose%20Juan%20Carrasco%20WEB.png"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-02-mas-de-dos-mil-euros-en-premios-en-el-sexto-core-challenge-upct-para-estudiantes-y-recien-egresados-emprendedores",
    "titulo": "Más de dos mil euros en premios en el sexto CORE Challenge UPCT para estudiantes y recién egresados emprendedores",
