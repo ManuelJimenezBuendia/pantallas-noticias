@@ -1,19 +1,91 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-04T06:51:51+00:00",
+ "actualizado": "2026-12-04T16:01:33+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-04-regenera-presenta-sus-lineas-de-innovacion-para-fomentar-la-colaboracion-con-los-investigadores-de-la-upct",
+   "titulo": "Regenera presenta sus líneas de innovación para fomentar la colaboración con los investigadores de la UPCT",
+   "fecha": "2026-12-04",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18643DSC_0238.JPG",
+   "pieFoto": "Francisco David Gallego, director general de Regenera, durante la presentación.",
+   "centros": [
+    "etsino",
+    "eicm"
+   ],
+   "resumen": "La empresa Regenera ha presentado este viernes en el campus de Alfonso XIII sus principales líneas de innovación ante investigadores de la Universidad Politécnica de Cartagena. La compañía busca propiciar la colaboración con la UPCT para concurrir a nuevas convocatorias de I+D+i en temáticas como hidrógeno verde, electrificación de infraestructuras, eficiencia energética, digitalización, agua y economía circular.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18643DSC_0238.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-04-natalia-falagan-imparte-la-ultima-conferencia-del-ano-de-sinapsis-ibv-",
+   "titulo": "Natalia Falagán imparte la última conferencia del año de Sinapsis-IBV",
+   "fecha": "2026-12-04",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18642WhatsApp%20Image%202026-12-03%20at%2012.23.58.jpeg",
+   "pieFoto": "Natalia Falagán durante la charla.",
+   "centros": [
+    "etsia"
+   ],
+   "resumen": "La investigadora Natalia Falagán impartió este jueves la última conferencia del año del ciclo de seminarios Sinapsis-IBV, con una ponencia titulada 'Ciencia e innovación para sistemas agroalimentarios sostenibles'.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18642WhatsApp%20Image%202026-12-03%20at%2012.23.58.jpeg"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-04-la-upct-impulsa-la-cocreacion-ciudadana-del-proyecto-europeo-life-supergreenblocks",
+   "titulo": "La UPCT impulsa la cocreación ciudadana del proyecto europeo LIFE SuperGREENBlocks",
+   "fecha": "2026-12-04",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18641Sin%20titulo.jpg",
+   "pieFoto": "Fotografía de la reunión.",
+   "centros": [
+    "etsii",
+    "eicm"
+   ],
+   "resumen": "La Universidad Politécnica de Cartagena (UPCT) participa activamente en LIFE SuperGREENBlocks, el proyecto europeo que transformará la supermanzana del Ensanche de Cartagena en un entorno urbano más verde y resiliente. El proyecto está coordinado por el Ayuntamiento de Cartagena y cofinanciado por el Programa LIFE de la Unión Europea.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18641Sin%20titulo.jpg"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-04-estudiantes-de-navales-visitan-la-cofradia-de-pescadores-de-cartagena",
+   "titulo": "Estudiantes de Navales visitan la cofradía de pescadores de Cartagena",
+   "fecha": "2026-12-04",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18640IMG_20261202_104402.jpg",
+   "pieFoto": "Los estudiantes durante la visita.",
+   "centros": [
+    "etsino"
+   ],
+   "resumen": "Estudiantes del Máster de Ingeniería Naval y Oceánica han tenido la oportunidad de conocer mejor el sector pesquero de la Región de Murcia gracias a la visita a la cofradía de Cartagena que han realizado acompañados de Bartolomé Navarro Nuevo, patrón mayor de la cofradía y presidente de la Federación de Cofradías de Pescadores.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18640IMG_20261202_104402.jpg"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-04-la-upct-distribuye-a-un-restaurante-de-la-palma-los-huevos-de-sus-gallinas-de-raza-autoctona-murciana",
+   "titulo": "La UPCT distribuye a un restaurante de La Palma los huevos de sus gallinas de raza autóctona murciana",
+   "fecha": "2026-12-04",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186398T7A7134.JPG",
+   "pieFoto": "Responsables del restaurante y de la UPCT hacen entrega de las primeras dos docenas en la sala de etiquetado de los huevos.",
+   "centros": [],
+   "resumen": "De clara más consistente y yema más cremosa, son ricos en omega-3 por su alimentación con subproductos agrícolas, hierbas e insectos",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186398T7A7134.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-04-ganadores-y-ganadoras-de-los-concursos-por-el-25n-de-fotografia-podcast-relatos-y-de-la-regata-de-dragones-recogen-sus-premios",
+   "titulo": "Ganadores y ganadoras de los concursos por el 25N de fotografía, podcast, relatos y de la Regata de Dragones recogen sus premios",
+   "fecha": "2026-12-04",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186388T7A7123.JPG",
+   "pieFoto": "Foto de grupo de los ganadores de los concursos por el 25N.",
+   "centros": [
+    "etsae"
+   ],
+   "resumen": "La Unidad de Igualdad de la UPCT ha entregado hoy los premios a los ganadores y ganadoras de los concursos por el 25N de fotografía, podcast, relatos y de la regata de dragones, en un acto presidido por el Rector, Mathieu Kessler, y la directora general de Mujer y Prevención de Violencia de Género de la CARM, Ana Belén Martínez.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186388T7A7123.JPG"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-04-de-agronomos-a-mozambique-para-poner-la-ingenieria-al-servicio-de-los-demas",
    "titulo": "De Agrónomos a Mozambique para poner la Ingeniería al servicio de los demás",
    "fecha": "2026-12-04",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18626WhatsApp%20Image%202026-11-23%20at%2011.46.03.jpeg",
-   "pieFoto": "",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18626dia-mundial-voluntarios.png",
+   "pieFoto": "Alejandro Trabalón, junto a operarios locales, instalando un invernadero en Mozambique.",
    "centros": [
     "etsia",
     "fce"
    ],
    "resumen": "A 8.000 kilómetros de su casa, Alejandro Trabalón Tornero (Alcantarilla, 2004) está descubriendo cómo la ingeniería puede mejorar las oportunidades de otros jóvenes. Estudiante de la Escuela de Agrónomos de la UPCT, llegó el pasado mes de octubre a Mozambique para participar como voluntario en un proyecto de cooperación agrícola que contempla el montaje de dos invernaderos.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18626WhatsApp%20Image%202026-11-23%20at%2011.46.03.jpeg"
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18626dia-mundial-voluntarios.png"
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-03-jose-miguel-molina-reelegido-director-de-la-escuela-de-ingenieria-agronomica",
@@ -52,7 +124,7 @@
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-03-murcia-acoge-la-huertecica-y-afemar-optan-a-la-recaudacion-solidaria-de-gota-a-gota",
-   "titulo": "Ocho colectivos optan a la recaudación solidaria de ‘Gota a Gota’ de la UPCT",
+   "titulo": "Ocho colectivos optan a la recaudación solidaria de 'Gota a Gota' de la UPCT",
    "fecha": "2026-12-03",
    "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18633Gota%20a%20Gota%20UPCT%202025.JPG",
    "pieFoto": "Entrega del dheque al doctor Pérez Pallarés el pasado año.",
@@ -218,26 +290,6 @@
    ],
    "resumen": "Lidia Amat Busquier, la estudiante del grado en Recursos Minerales y Energía con mejor expediente académico de primer curso de la UPCT durante el curso 2025-2026, ha conseguido una de las becas Santander, un reconocimiento que premia el talento, el esfuerzo y la excelencia académica.",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18620Lidia%20Amat1.jpg"
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-11-26-la-regata-de-dragones-contra-la-violencia-de-genero-comienza-con-un-minuto-de-silencio-por-veronica-asesinada-en-bullas",
-   "titulo": "La Regata de Dragones contra la Violencia de Género comienza con un minuto de silencio por Verónica, asesinada en Bullas",
-   "fecha": "2026-11-26",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18619WhatsApp%20Image%202026-11-26%20at%2013.06.57.jpeg",
-   "pieFoto": "",
-   "resumen": "La Regata de Dragones contra la Violencia de Género ha comenzado hoy con un minuto de silencio en memoria de Verónica, la mujer de 32 años asesinada ayer en Bullas, coincidiendo con el Día Internacional de la Eliminación de la Violencia contra las Mujeres.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18619WhatsApp%20Image%202026-11-26%20at%2013.06.57.jpeg",
-   "centros": []
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-11-26-catorce-equipos-reman-contra-la-violencia-de-genero-en-la-iii-regata-de-dragones",
-   "titulo": "Catorce equipos reman contra la violencia de género en la III Regata de Dragones",
-   "fecha": "2026-11-26",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18618regata%20dragones.jpeg",
-   "pieFoto": "Una de las carreras que se han disputado hoy.",
-   "resumen": "La Unidad de Igualdad y Diversidad de la UPCT, en colaboración con el Servicio de Deportes, ha organizado hoy la tercera edición de la Regata de Dragones contra la Violencia de Género, celebrada esta mañana en la Cola de Ballena y que se ha iniciado con un minuto de silencio por la mujer asesinada ayer en Bullas.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18618regata%20dragones.jpeg",
-   "centros": []
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-11-25-la-upct-premia-la-creatividad-que-conciencia-contra-la-violencia-de-genero-a-traves-de-las-palabras-las-imagenes-y-el-audio",
