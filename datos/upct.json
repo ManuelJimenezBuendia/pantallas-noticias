@@ -1,7 +1,65 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-03T07:40:01+00:00",
+ "actualizado": "2026-12-04T06:51:51+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-04-de-agronomos-a-mozambique-para-poner-la-ingenieria-al-servicio-de-los-demas",
+   "titulo": "De Agrónomos a Mozambique para poner la Ingeniería al servicio de los demás",
+   "fecha": "2026-12-04",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18626WhatsApp%20Image%202026-11-23%20at%2011.46.03.jpeg",
+   "pieFoto": "",
+   "centros": [
+    "etsia",
+    "fce"
+   ],
+   "resumen": "A 8.000 kilómetros de su casa, Alejandro Trabalón Tornero (Alcantarilla, 2004) está descubriendo cómo la ingeniería puede mejorar las oportunidades de otros jóvenes. Estudiante de la Escuela de Agrónomos de la UPCT, llegó el pasado mes de octubre a Mozambique para participar como voluntario en un proyecto de cooperación agrícola que contempla el montaje de dos invernaderos.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18626WhatsApp%20Image%202026-11-23%20at%2011.46.03.jpeg"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-03-jose-miguel-molina-reelegido-director-de-la-escuela-de-ingenieria-agronomica",
+   "titulo": "José Miguel Molina, reelegido director de la Escuela de Ingeniería Agronómica",
+   "fecha": "2026-12-03",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186378T7A7057.JPG",
+   "pieFoto": "José Miguel Molina, junto a los subdirectores Daniel García, Eva Armero y Noelia Castillejo y con la secretaria del centro, Mariluz Medraño.",
+   "centros": [
+    "etsia",
+    "fce"
+   ],
+   "resumen": "La Junta de Centro de la Escuela de Ingeniería Agronómica ha reelegido esta mañana, con un 88% de votos favorables, a José Miguel Molina Martínez como director de la ETSIA para los próximos seis años.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186378T7A7057.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-03-fernando-de-retes-premio-regional-de-arquitectura-pone-el-colofon-al-ciclo-de-conferencias-de-la-etsae",
+   "titulo": "Fernando de Retes, Premio Regional de Arquitectura, pone el colofón al ciclo de conferencias de la ETSAE",
+   "fecha": "2026-12-03",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186368T7A7034.JPG",
+   "pieFoto": "Fernando de Retes, durante su conferencia, hoy en la UPCT.",
+   "centros": [
+    "etsae"
+   ],
+   "resumen": "El arquitecto y urbanista Fernando de Retes ha impartido esta mañana la conferencia de clausura del ciclo 'Arquitectura de Maduración' con el que la Escuela de Arquitectura y Edificación (ETSAE) de la UPCT ha mostrado a sus estudiantes las perspectivas y visión de la profesión de estudios arquitectónicos con trayectorias de diferente extensión.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186368T7A7034.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-03-elevada-participacion-en-la-campana-de-pruebas-rapidas-de-vih-en-la-casa-del-estudiante",
+   "titulo": "Elevada participación en la campaña de pruebas rápidas de VIH en la Casa del Estudiante",
+   "fecha": "2026-12-03",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186358T7A7012.JPG",
+   "pieFoto": "Una alumna recogiendo el dispositivo con el que se realiza el test, hoy en la Casa del Estudiante.",
+   "centros": [],
+   "resumen": "Más de 50 estudiantes han participado esta mañana en la campaña de pruebas rápidas de VIH para conocer su estado serológico de manera confidencial y gratuita. El método consiste en tomar una muestra de saliva y el resultado se obtiene en 30 minutos.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186358T7A7012.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-03-murcia-acoge-la-huertecica-y-afemar-optan-a-la-recaudacion-solidaria-de-gota-a-gota",
+   "titulo": "Ocho colectivos optan a la recaudación solidaria de ‘Gota a Gota’ de la UPCT",
+   "fecha": "2026-12-03",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18633Gota%20a%20Gota%20UPCT%202025.JPG",
+   "pieFoto": "Entrega del dheque al doctor Pérez Pallarés el pasado año.",
+   "centros": [],
+   "resumen": "Las votaciones estarán abiertas desde el viernes 4 de diciembre, a las 8:00 horas, hasta el miércoles 16, a las 23:59 horas",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18633Gota%20a%20Gota%20UPCT%202025.JPG"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-03-de-once-dias-en-coma-por-una-hemorragia-cerebral-a-estudiar-ingenieria-mecanica-",
    "titulo": "De once días en coma por una hemorragia cerebral a estudiar Ingeniería Mecánica",
@@ -182,16 +240,6 @@
    "centros": []
   },
   {
-   "enlace": "https://www.upct.es/noticias/2026-11-26-talentforum-reune-a-un-centenar-de-estudiantes-investigadores-y-emprendedores-en-tecnologias-verdes",
-   "titulo": "Talent+FORUM reúne a un centenar de estudiantes, investigadores y emprendedores en tecnologías verdes",
-   "fecha": "2026-11-26",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186178T7A6927.JPG",
-   "pieFoto": "La vicerrectora Maté junto a José María Moncasi, Juanma Revuelta y Xavier Verdaguer, tras la presentación del evento.",
-   "resumen": "La tercera edición de este encuentro para promover el emprendimiento ha fomentado el intercambio de ideas y proyectos con mesas temáticas",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186178T7A6927.JPG",
-   "centros": []
-  },
-  {
    "enlace": "https://www.upct.es/noticias/2026-11-25-la-upct-premia-la-creatividad-que-conciencia-contra-la-violencia-de-genero-a-traves-de-las-palabras-las-imagenes-y-el-audio",
    "titulo": "La UPCT premia la creatividad que conciencia contra la violencia de género a través de las palabras, las imágenes y el audio",
    "fecha": "2026-11-25",
@@ -204,16 +252,6 @@
    ]
   },
   {
-   "enlace": "https://www.upct.es/noticias/2026-11-25-la-comunidad-universitaria-muestra-su-compromiso-contra-la-violencia-de-genero-por-el-25n",
-   "titulo": "La comunidad universitaria muestra su compromiso contra la Violencia de Género por el 25N",
-   "fecha": "2026-11-25",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18614composicion.png",
-   "pieFoto": "Fotografías de la lectura del manifiesto en los tres campus y el Rectorado.",
-   "resumen": "El manifiesto de CRUE se ha leído simultáneamente en los tres campus y en el Rectorado",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18614composicion.png",
-   "centros": []
-  },
-  {
    "enlace": "https://www.upct.es/noticias/2026-11-25-estudiantes-de-ingenieria-de-recursos-minerales-visitan-una-cantera-de-yesos-en-almeria",
    "titulo": "Estudiantes de Ingeniería de Recursos Minerales visitan una cantera de yesos en Almería",
    "fecha": "2026-11-25",
@@ -224,16 +262,6 @@
    "centros": [
     "eicm"
    ]
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-11-24-la-politecnica-de-riga-acoge-la-semana-de-revision-anual-de-eut",
-   "titulo": "La politécnica de Riga acoge la Semana de Revisión Anual de EUt+",
-   "fecha": "2026-11-24",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18611WhatsApp%20Image%202026-11-24%20at%2013.34.18%20%281%29.jpeg",
-   "pieFoto": "Representantes de la UPCT, esta semana en la RTU.",
-   "resumen": "La Universidad Técnica de Riga (RTU) acoge desde ayer la Semana de Revisión Anual de EUt+, reuniendo a representantes de la alianza de Universidades Tecnológicas Europeas (EUt+) en el Campus de Ķīpsala para reflexionar sobre el progreso en las áreas clave de actividad de la alianza y debatir las prioridades para el próximo año.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18611WhatsApp%20Image%202026-11-24%20at%2013.34.18%20%281%29.jpeg",
-   "centros": []
   }
  ]
 }
