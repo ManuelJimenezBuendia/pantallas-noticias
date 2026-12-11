@@ -1,7 +1,61 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-11T02:42:56+00:00",
+ "actualizado": "2026-12-11T22:03:02+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-11-estudiantes-de-turismo-disenan-la-gymkana-de-historias-y-leyendas-de-cartagena-una-ruta-para-redescubrir-la-ciudad",
+   "titulo": "Estudiantes de Turismo diseñan la 'Gymkana de Historias y Leyendas de Cartagena', una ruta para redescubrir la ciudad",
+   "fecha": "2026-12-11",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186538T7A7269.JPG",
+   "pieFoto": "Los dos estudiantes de Turismo que han presentado este viernes la yincana.",
+   "centros": [
+    "fce"
+   ],
+   "resumen": "Estudiantes del Grado de Turismo de la Universidad Politécnica de Cartagena (UPCT) han diseñado la 'Gymkana de Historias y Leyendas de Cartagena', una iniciativa que permitirá a participantes de todas las edades conocer los secretos, personajes y leyendas que esconden algunos de los rincones más emblemáticos de la ciudad.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186538T7A7269.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-12-campana-de-mecenazgo-para-impulsar-proyectos-de-la-comunidad-universitaria-con-impacto-social",
+   "titulo": "Campaña de mecenazgo para impulsar proyectos de la comunidad universitaria con impacto social",
+   "fecha": "2026-12-11",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18652DSC02358.JPG",
+   "pieFoto": "Estudiantes que acudieron a Valencia a limpiar tras la DANA de 2024 con material comprado por la UPCT.",
+   "centros": [
+    "etsia",
+    "etsii",
+    "etsit",
+    "etsino",
+    "fce",
+    "eicm",
+    "etsae"
+   ],
+   "resumen": "El Vicerrectorado de Economía y Planificación organiza un encuentro informativo el 22 de diciembre para captar propuestas que puedan financiarse mediante donaciones y micromecenazgo",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18652DSC02358.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-11-jose-miguel-molina-premio-envasador-a-la-innovacion-agroalimentaria-",
+   "titulo": "José Miguel Molina, Premio Envasador a la Innovación Agroalimentaria",
+   "fecha": "2026-12-11",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18651e10bc69a-d687-4ed7-9373-6741ca9c2121.jpg",
+   "pieFoto": "José Miguel Molina al recoger su Premio Envasador a la Innovación Agroalimentaria.",
+   "centros": [
+    "etsia"
+   ],
+   "resumen": "La multinacional de fabricación de envases y embalajes Sonoco, que cuenta en la Región con instalaciones en Torres de Cotillas de la antigua Mivisa, ha entregado este miércoles uno de sus Premios Envasador al docente e investigador de la UPCT José Miguel Molina, director de la Escuela de Ingeniería Agronómica de la Universidad Politécnica de Cartagena.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18651e10bc69a-d687-4ed7-9373-6741ca9c2121.jpg"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-11-estudiantes-de-ingenieria-biomedica-visitan-el-centro-de-simulacion-clinica-avanzada-del-rosell",
+   "titulo": "Estudiantes de Ingeniería Biomédica visitan el Centro de Simulación Clínica Avanzada del Rosell",
+   "fecha": "2026-12-11",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18650Inubando_5_IMG_20261210_122304.jpg",
+   "pieFoto": "Un estudiante realiza una práctica de intubación con un maniquí.",
+   "centros": [
+    "etsii"
+   ],
+   "resumen": "Estudiantes de cuarto curso del Grado en Ingeniería Biomédica (GIB) de la UPCT visitaron este jueves el Centro de Simulación Clínica Avanzada (CSCA) del Hospital General Universitario Santa María del Rosell, como una actividad de la asignatura Equipos para Diagnóstico, Monitorización y Terapia.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18650Inubando_5_IMG_20261210_122304.jpg"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-10-la-upct-renueva-su-web-priorizando-la-funcionalidad-el-rendimiento-y-la-accesibilidad",
    "titulo": "La UPCT renueva su web priorizando la funcionalidad, el rendimiento y la accesibilidad",
@@ -203,16 +257,6 @@
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186358T7A7012.JPG"
   },
   {
-   "enlace": "https://www.upct.es/noticias/2026-12-03-murcia-acoge-la-huertecica-y-afemar-optan-a-la-recaudacion-solidaria-de-gota-a-gota",
-   "titulo": "Ocho colectivos optan a la recaudación solidaria de 'Gota a Gota' de la UPCT",
-   "fecha": "2026-12-03",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18633Gota%20a%20Gota%20UPCT%202025.JPG",
-   "pieFoto": "Entrega del dheque al doctor Pérez Pallarés el pasado año.",
-   "centros": [],
-   "resumen": "Las votaciones estarán abiertas desde el viernes 4 de diciembre, a las 8:00 horas, hasta el miércoles 16, a las 23:59 horas",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18633Gota%20a%20Gota%20UPCT%202025.JPG"
-  },
-  {
    "enlace": "https://www.upct.es/noticias/2026-12-03-de-once-dias-en-coma-por-una-hemorragia-cerebral-a-estudiar-ingenieria-mecanica-",
    "titulo": "De once días en coma por una hemorragia cerebral a estudiar Ingeniería Mecánica",
    "fecha": "2026-12-03",
@@ -241,16 +285,6 @@
    ],
    "resumen": "El Vicerrectorado de Economía y Planificación, a través de la Oficina de Emprendimiento y Mecenazgo y en colaboración con el Instituto de Fomento, convoca la sexta edición del CORE Challenge UPCT, un nuevo reto para estudiantes que reparte más de dos mil euros en premios a los mejores ideas de negocio.",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18634DSC06554.JPG"
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-12-01-la-upct-inicia-con-800000-euros-su-plan-de-renovacion-y-actualizacion-de-laboratorios-docentes",
-   "titulo": "La UPCT inicia con 800.000 euros su plan de renovación y actualización de laboratorios docentes",
-   "fecha": "2026-12-01",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18632DSC_0282.JPG",
-   "pieFoto": "Estudiantes en un laboratorio docente de Ingeniería Eléctrica.",
-   "centros": [],
-   "resumen": "La iniciativa se enmarca en el objetivo estratégico de ofrecer la formación más relevante, adaptada a los retos tecnológicos y a las necesidades sociales",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18632DSC_0282.JPG"
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-01-un-alumno-de-ingenieria-telematica-premio-al-mejor-tfg-de-la-catedra-primafrio-logistica-40",
