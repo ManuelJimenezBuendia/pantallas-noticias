@@ -1,7 +1,39 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-09T19:02:35+00:00",
+ "actualizado": "2026-12-11T02:42:56+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-10-la-upct-renueva-su-web-priorizando-la-funcionalidad-el-rendimiento-y-la-accesibilidad",
+   "titulo": "La UPCT renueva su web priorizando la funcionalidad, el rendimiento y la accesibilidad",
+   "fecha": "2026-12-10",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186498T7A7209.JPG",
+   "pieFoto": "La nueva web en sus versiones para ordenador, tablet y smartphone.",
+   "centros": [
+    "etsia",
+    "etsii",
+    "etsit",
+    "etsino",
+    "fce",
+    "eicm",
+    "etsae",
+    "empleo y empresas",
+    "relaciones internacionales"
+   ],
+   "resumen": "La Politécnica de Cartagena ha estrenado este jueves nuevo diseño en su portal web, en línea con la identidad corporativa que ha renovado este curso y por la que se presenta como la universidad “basada en retos reales”.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186498T7A7209.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-10-adrian-campillo-y-angela-toro-ganadores-del-concurso-de-fotografias-de-paisaje-que-se-exponen-en-el-panol",
+   "titulo": "Adrián Campillo y Ángela Toro, ganadores del concurso de fotografías de paisaje que se exponen en el Pañol",
+   "fecha": "2026-12-10",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18648IMG_8098.jpeg",
+   "pieFoto": "Los estudiantes premiados, junto al resto de concursantes y los miembros del jurado, en el Pañol.",
+   "centros": [
+    "etsae"
+   ],
+   "resumen": "Los estudiantes Adrián Campillo Cegarra y Ángela Toro Orozco han ganado, respectivamente, el primer y segundo premio de la segunda edición del concurso de fotografía de la asignatura optativa Paisaje Urbano y Natural que se imparte en el Grado en Fundamentos de Arquitectura.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18648IMG_8098.jpeg"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-09-elevada-asistencia-a-las-charlas-informativas-sobre-las-movilidades-erasmus-",
    "titulo": "Elevada asistencia a las charlas informativas sobre las movilidades Erasmus+",
@@ -219,16 +251,6 @@
    "centros": [],
    "resumen": "La iniciativa se enmarca en el objetivo estratégico de ofrecer la formación más relevante, adaptada a los retos tecnológicos y a las necesidades sociales",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18632DSC_0282.JPG"
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-12-01-crai-informa-de-la-posibilidad-de-publicar-en-acceso-abierto-y-sin-costes-en-open-research-europe",
-   "titulo": "CRAI informa de la posibilidad de publicar en acceso abierto y sin costes en Open Research Europe",
-   "fecha": "2026-12-01",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18630ORE.png",
-   "pieFoto": "Imagen promocional del Open Research Europe.",
-   "centros": [],
-   "resumen": "El Centro de Recursos para el Aprendizaje y la Investigación (CRAI) de la UPCT informa en su web de que España se ha incorporado a Open Research Europe (ORE), la plataforma europea de publicación científica en acceso abierto impulsada por la Comisión Europea.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18630ORE.png"
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-01-un-alumno-de-ingenieria-telematica-premio-al-mejor-tfg-de-la-catedra-primafrio-logistica-40",
