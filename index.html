@@ -184,7 +184,8 @@
     flex: none; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: calc(1.6 * var(--u));
     font-family: var(--titulares); font-weight: 500; font-size: calc(2.6 * var(--u)); line-height: 1.2;
   }
-  .cat { text-transform: uppercase; letter-spacing: .06em; font-weight: 600; }
+  /* Sección con mayúscula inicial y en Medium, como los ejemplos del manual (pp. 63-64). */
+  .cat { font-weight: 500; }
   .cat::after { content: "·"; margin-left: calc(1.6 * var(--u)); font-weight: 500; }
   h1 {
     flex: none; margin-top: calc(2.4 * var(--u));
