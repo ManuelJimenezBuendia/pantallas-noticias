@@ -44,9 +44,14 @@
     bucle=1                         vuelve a empezar al acabar (si no, se queda en la última,
                                     porque Anthias recarga la página cada vez que la muestra)
     transicion=fundido              paso de una noticia a otra: fundido (por defecto), cascada (el
-                                    contenido sale subiendo y entra desde abajo, uno tras otro) o
+                                    contenido sale subiendo y entra desde abajo, uno tras otro),
                                     cortinilla (el color del centro barre la foto; el texto, como
-                                    en la cascada)
+                                    en la cascada) o reticula (como HEIDI: celdas del color del
+                                    centro tapan la foto una a una y se retiran con la nueva; el
+                                    texto, como en la cascada)
+    entrada=reticula                al cargar la página, la entrada de HEIDI (la herramienta de
+                                    diseño de la UPCT): las manchas de color entran celda a celda
+                                    desde su borde, luego los textos y al final el logo (unos 3 s)
     pausa=1                        no pasa de noticia (para capturas); inicio=k empieza en la k-ésima
     vertical=1 | izquierda          pantalla vertical: retícula de 5 × 3, con la foto arriba, el
                                     titular en medio y el resto abajo (no admite diseno=foto).
@@ -280,6 +285,26 @@
   /* Bajo la cortinilla, la foto cambia sin fundido. */
   .cortinilla .noticia .foto .cambia { opacity: 1; transform: none; transition: none; }
 
+  /* Celdas, como anima HEIDI (entrada=reticula y transicion=reticula): un bloque se parte en
+     sus módulos de la retícula y cada celda entra desde su borde, alternando como un tablero
+     (x: de lado; y: de arriba abajo). Solo se anima transform. */
+  .celdas { position: absolute; inset: 0; pointer-events: none; }
+  .celdas i { position: absolute; display: block; }
+  .bloque:not(.foto) > :not(.celdas) { position: relative; z-index: 1; }
+  /* Entrada: hasta que estén preparadas las animaciones, nada a la vista; sin las transiciones
+     del texto, que taparían la animación. */
+  .intro { visibility: hidden; }
+  .intro .cambia, .entrando .cambia { transition: none !important; }
+  /* Transición por celdas: tapan la foto en 0,55 s y se retiran por el otro lado con la nueva. */
+  .velo { z-index: 1; }
+  .velo i { background: var(--color); transition: transform .3s cubic-bezier(.65, 0, .35, 1) var(--d, 0s); }
+  .velo i.x { transform: scaleX(0); transform-origin: right center; }
+  .velo i.y { transform: scaleY(0); transform-origin: center bottom; }
+  .oculto .velo i.x { transform: scaleX(1); transform-origin: left center; }
+  .oculto .velo i.y { transform: scaleY(1); transform-origin: center top; }
+  .entra .velo i { transform: none; transition: none; }
+  .por-celdas .noticia .foto .cambia { opacity: 1; transform: none; transition: none; }
+
   /* Sin noticias: el logo sobre negro. */
   .vacio { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; }
   .vacio img { display: block; width: min(calc(.7 * var(--ancho)), calc(125 * var(--u))); height: auto; margin: 0 auto; }
@@ -338,10 +363,15 @@ const PAUSA = params.get("pausa") === "1";
 const BUCLE = params.get("bucle") === "1";
 const INICIO = parseInt(params.get("inicio") || "0", 10) || 0;
 // Transición entre noticias: fundido (por defecto), cascada o cortinilla.
-const TRANSICION = { cascada: "cascada", cortinilla: "cortinilla", cortina: "cortinilla" }[
+const HEIDI = { reticula: true, "retícula": true, celdas: true, heidi: true };
+const TRANSICION = { cascada: "cascada", cortinilla: "cortinilla", cortina: "cortinilla",
+                     reticula: "reticula", "retícula": "reticula", celdas: "reticula", heidi: "reticula" }[
   (params.get("transicion") || "").trim().toLowerCase()] || "fundido";
 if (TRANSICION !== "fundido") document.documentElement.classList.add("mueve");
 if (TRANSICION === "cortinilla") document.documentElement.classList.add("cortinilla");
+if (TRANSICION === "reticula") document.documentElement.classList.add("por-celdas");
+// Entrada al cargar la página, como en HEIDI (entrada=reticula).
+const ENTRADA = HEIDI[(params.get("entrada") || "").trim().toLowerCase()] === true;
 // Lo que tarda en salir una noticia, en ms (la entrada de la siguiente ya cuenta como suya).
 const SALIDA = TRANSICION === "fundido" ? 600 : 550;
 
@@ -568,8 +598,74 @@ function ajustar(bloqueTitulo, titular, bloqueResumen, resumen) {
   resumen.hidden = lineas < 1;
 }
 
+// Parte un bloque en sus módulos de la retícula (filas y columnas de su grid-area): una capa
+// con una celda por módulo, «x» o «y» alternando como un tablero. Devuelve la capa y las
+// celdas, con su fila y columna en la retícula.
+function partir(bloque, clase) {
+  const e = getComputedStyle(bloque);
+  const f0 = parseInt(e.gridRowStart, 10), f1 = parseInt(e.gridRowEnd, 10);
+  const c0 = parseInt(e.gridColumnStart, 10), c1 = parseInt(e.gridColumnEnd, 10);
+  const capa = crear("div", "celdas " + clase);
+  const celdas = [];
+  for (let f = f0; f < f1; f++) {
+    for (let c = c0; c < c1; c++) {
+      const celda = crear("i", (f + c) % 2 ? "y" : "x");
+      Object.assign(celda.style, {
+        left: (c - c0) / (c1 - c0) * 100 + "%", width: 100 / (c1 - c0) + "%",
+        top: (f - f0) / (f1 - f0) * 100 + "%", height: 100 / (f1 - f0) + "%",
+      });
+      capa.append(celda);
+      celdas.push({ celda, f, c });
+    }
+  }
+  return { capa, celdas };
+}
+const enOrden = (a, b) => a.f - b.f || a.c - b.c;
+
+// Entrada de HEIDI (entrada=reticula), unos 3 s: 1) las manchas de color (y la negra y la
+// blanca) entran celda a celda, una tras otra, mientras aparece la foto; 2) los textos, de
+// arriba abajo; 3) el logo. Al acabar, cada bloque recupera su fondo y se quitan las celdas.
+function entradaPorCeldas(marco) {
+  const SUAVE = "cubic-bezier(.2, .7, .2, 1)";
+  const anims = [];
+  const anima = (el, fotogramas, retraso, duracion, curva) =>
+    anims.push(el.animate(fotogramas, { delay: retraso, duration: duracion, easing: curva, fill: "both" }));
+  const capas = [], celdas = [];
+  for (const b of marco.querySelectorAll(".bloque:not(.foto)")) {
+    const fondo = getComputedStyle(b).backgroundColor;
+    const p = partir(b, "manchas");
+    p.capa.querySelectorAll("i").forEach(i => { i.style.background = fondo; });
+    b.prepend(p.capa);
+    b.style.background = "transparent";
+    capas.push(p.capa);
+    celdas.push(...p.celdas);
+  }
+  celdas.sort(enOrden).forEach(({ celda }, k) => {
+    const x = celda.classList.contains("x");
+    celda.style.transformOrigin = x ? "left center" : "center top";
+    anima(celda, [{ transform: x ? "scaleX(0)" : "scaleY(0)" }, { transform: "none" }], k * 70, 520, SUAVE);
+  });
+  const foto = marco.querySelector(".foto img");
+  if (foto) anima(foto, [{ opacity: 0, transform: "scale(1.05)" }, { opacity: 1, transform: "none" }], 0, 1400, "ease-out");
+  let t = Math.max(0, celdas.length - 1) * 70 + 420;
+  const textos = [...marco.querySelectorAll(".bloque:not(.marca) .cambia:not(img), .progreso")]
+    .filter(el => !el.hidden && el.getClientRects().length);
+  textos.forEach((el, k) => anima(el, [{ opacity: 0, transform: "translateY(calc(3 * var(--u)))" },
+                                       { opacity: 1, transform: "none" }], t + k * 110, 600, SUAVE));
+  t += Math.max(0, textos.length - 1) * 110 + 420;
+  for (const logo of marco.querySelectorAll(".marca > :not(.celdas)")) anima(logo, [{ opacity: 0 }, { opacity: 1 }], t, 500, "ease-out");
+  marco.classList.add("entrando");
+  marco.classList.remove("intro");
+  setTimeout(() => {
+    marco.querySelectorAll(".bloque").forEach(b => { b.style.background = ""; });
+    capas.forEach(c => c.remove());
+    anims.forEach(a => a.cancel());
+    marco.classList.remove("entrando");
+  }, t + 600);
+}
+
 async function mostrarNoticias(noticias) {
-  const marco = crear("div", "noticia entra");
+  const marco = crear("div", ENTRADA ? "noticia entra intro" : "noticia entra");
   // Foto (con la cortina de color de transicion=cortinilla encima)
   const figura = crear("figure", "bloque foto");
   const img = crear("img", "cambia");
@@ -604,6 +700,14 @@ async function mostrarNoticias(noticias) {
   const pie = crear("div", "bloque pie");
   marco.append(figura, marca, bloqueTitulo, bloqueResumen, pie);
   raiz.append(marco);
+  // transicion=reticula: celdas del color del centro sobre la foto, una tras otra (0 a 0,25 s).
+  if (TRANSICION === "reticula") {
+    const p = partir(figura, "velo");
+    p.celdas.sort(enOrden).forEach(({ celda }, k, todas) => {
+      celda.style.setProperty("--d", (todas.length > 1 ? k * 0.25 / (todas.length - 1) : 0).toFixed(3) + "s");
+    });
+    figura.append(p.capa);
+  }
 
   // Las fotos se cargan de una en una: la de la noticia actual y, mientras se ve, la siguiente.
   const fotos = [];
@@ -662,6 +766,7 @@ async function mostrarNoticias(noticias) {
   window.addEventListener("resize", () => ajustar(bloqueTitulo, titular, bloqueResumen, resumen));
 
   await mostrar();
+  if (ENTRADA) entradaPorCeldas(marco);
   if (PAUSA || noticias.length < 2) return;
   // Cada noticia dura SEGUNDOS, contando su salida (SALIDA). Anthias vuelve a cargar la
   // página cada vez que le toca: al acabar, se queda en la última. Vuelve a empezar con
