@@ -1,7 +1,29 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-11T22:03:02+00:00",
+ "actualizado": "2026-12-15T06:46:14+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-14-la-upct-lleva-a-lorca-las-oportunidades-de-transferencia-a-las-empresas-de-la-idi-que-genera-la-universidad",
+   "titulo": "La UPCT lleva a Lorca las oportunidades de transferencia a las empresas de la I+D+i que genera la Universidad",
+   "fecha": "2026-12-14",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18655DSC06714.JPG",
+   "pieFoto": "Asistentes a la mesa de consulta sobre el Libro Blanco de la Transferencia, hoy en la sede de CECLOR.",
+   "centros": [],
+   "resumen": "La Universidad Politécnica de Cartagena ha celebrado este lunes en la sede de la Confederación Comarcal de Organizaciones Empresariales de Lorca (CECLOR) la segunda mesa de consulta para la elaboración de su libro blanco de la Transferencia, en una jornada que ha combinado el debate entre empresarios e investigadores con ponencias sobre las ventajas fiscales de la inversión en I+D+i y proyectos de referencia como los que impulsan Repsol y las empresas agrupadas en la Fundación Isaac Peral.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18655DSC06714.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-15-upct-y-grupo-huertas-colaboran-en-movilidad-sostenible-y-oportunidades-academicas-y-laborales",
+   "titulo": "UPCT y Grupo Huertas colaboran en movilidad sostenible y oportunidades académicas y laborales",
+   "fecha": "2026-12-14",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18654DSC_0326.JPG",
+   "pieFoto": "Grupo Huertas ha entregado el vehículo hoy en un acto celebrado en el campus CIM.",
+   "centros": [
+    "fce"
+   ],
+   "resumen": "La Politécnica dispondrá de un CUPRA Terramar híbrido y sus estudiantes accederán al programa de desarrollo y gestión del talento del Grupo, ‘Haz camino’",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18654DSC_0326.JPG"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-11-estudiantes-de-turismo-disenan-la-gymkana-de-historias-y-leyendas-de-cartagena-una-ruta-para-redescubrir-la-ciudad",
    "titulo": "Estudiantes de Turismo diseñan la 'Gymkana de Historias y Leyendas de Cartagena', una ruta para redescubrir la ciudad",
@@ -245,16 +267,6 @@
    ],
    "resumen": "El arquitecto y urbanista Fernando de Retes ha impartido esta mañana la conferencia de clausura del ciclo 'Arquitectura de Maduración' con el que la Escuela de Arquitectura y Edificación (ETSAE) de la UPCT ha mostrado a sus estudiantes las perspectivas y visión de la profesión de estudios arquitectónicos con trayectorias de diferente extensión.",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186368T7A7034.JPG"
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-12-03-elevada-participacion-en-la-campana-de-pruebas-rapidas-de-vih-en-la-casa-del-estudiante",
-   "titulo": "Elevada participación en la campaña de pruebas rápidas de VIH en la Casa del Estudiante",
-   "fecha": "2026-12-03",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186358T7A7012.JPG",
-   "pieFoto": "Una alumna recogiendo el dispositivo con el que se realiza el test, hoy en la Casa del Estudiante.",
-   "centros": [],
-   "resumen": "Más de 50 estudiantes han participado esta mañana en la campaña de pruebas rápidas de VIH para conocer su estado serológico de manera confidencial y gratuita. El método consiste en tomar una muestra de saliva y el resultado se obtiene en 30 minutos.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186358T7A7012.JPG"
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-03-de-once-dias-en-coma-por-una-hemorragia-cerebral-a-estudiar-ingenieria-mecanica-",
