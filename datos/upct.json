@@ -1,7 +1,41 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-15T06:46:14+00:00",
+ "actualizado": "2026-12-16T02:58:45+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-15-miguel-angel-jimenez-presidente-de-coec-y-fundador-de-jimbofresh-apadrina-la-anada-del-vino-tomas-ferro-de-tono-mas-melonero",
+   "titulo": "Miguel Ángel Jiménez, presidente de COEC y fundador de JimboFresh, apadrina la añada del vino Tomás Ferro de tono más melonero",
+   "fecha": "2026-12-15",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186588T7A7390.JPG",
+   "pieFoto": "Los responsables de la producción del vino, junto con el padrino, el Rector y el director general de Universidades.",
+   "centros": [
+    "etsia"
+   ],
+   "resumen": "La Universidad Politécnica de Cartagena ha presentado este mediodía la nueva añada de su vino Tomás Ferro, elaborado con uva merseguera, autóctona del Campo de Cartagena. El padrino de la producción de este año ha sido el nuevo presidente de COEC, Miguel Ángel Jiménez, fundador de la empresa hortofrutícola JimboFresh e ingeniero por la UPCT.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186588T7A7390.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-15-el-escultor-juan-jose-quiros-instala-en-el-rectorado-un-belen-con-piezas-unicas-y-centenarias",
+   "titulo": "El escultor Juan José Quirós instala en el Rectorado un belén con piezas únicas y centenarias",
+   "fecha": "2026-12-15",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18657DSC06740.JPG",
+   "pieFoto": "Juan José Quirós tras montar el belén en el Rectorado.",
+   "centros": [],
+   "resumen": "La entrada principal al Rectorado de la Universidad Politécnica de Cartagena exhibe desde este lunes un belén montado por el escultor Juan José Quirós con piezas únicas y centenarias de su colección particular.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18657DSC06740.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-15-la-doctora-por-la-upct-susana-zapata-gana-el-accesit-del-premio-nacional-a-la-mejor-tesis-de-la-catedra-agrobank-",
+   "titulo": "La doctora por la UPCT Susana Zapata gana el accésit del premio nacional a la mejor tesis de la Cátedra Agrobank",
+   "fecha": "2026-12-15",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18656FOTO-CATEDRA-AGROBANK.jpg",
+   "pieFoto": "Las premiadas, Susana Zapata y Silvia Villaró, junto al director de la cátedra y el gerente de Negocio de Agrobank, Josep Martínez.",
+   "centros": [
+    "etsia"
+   ],
+   "resumen": "La doctora por la Universidad Politécnica de Cartagena Susana Zapata ha recibido el accésit, dotado con 1.000 euros, del premio nacional que la Cátedra AgroBank de la Universitat de Lleida concede a la mejor tesis doctoral.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18656FOTO-CATEDRA-AGROBANK.jpg"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-14-la-upct-lleva-a-lorca-las-oportunidades-de-transferencia-a-las-empresas-de-la-idi-que-genera-la-universidad",
    "titulo": "La UPCT lleva a Lorca las oportunidades de transferencia a las empresas de la I+D+i que genera la Universidad",
