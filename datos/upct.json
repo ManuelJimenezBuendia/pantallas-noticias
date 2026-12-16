@@ -1,7 +1,25 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-16T16:03:13+00:00",
+ "actualizado": "2026-12-16T23:06:17+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-12-campana-de-mecenazgo-para-impulsar-proyectos-de-la-comunidad-universitaria-con-impacto-social",
+   "titulo": "Campaña de mecenazgo para impulsar proyectos de la comunidad universitaria con impacto social",
+   "fecha": "2026-12-17",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18652DSC02358.JPG",
+   "pieFoto": "Estudiantes que acudieron a Valencia a limpiar tras la DANA de 2024 con material comprado por la UPCT.",
+   "centros": [
+    "etsia",
+    "etsii",
+    "etsit",
+    "etsino",
+    "fce",
+    "eicm",
+    "etsae"
+   ],
+   "resumen": "El Vicerrectorado de Economía y Planificación organiza un encuentro informativo el 22 de diciembre para captar propuestas que puedan financiarse mediante donaciones y micromecenazgo",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18652DSC02358.JPG"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-16-premiados-proyectos-de-emprendimiento-en-economia-circular-robotica-submarina-y-diseno-naval-de-estudiantes-y-egresados-de-la-upct",
    "titulo": "Premiados proyectos de emprendimiento en economía circular, robótica submarina y diseño naval de estudiantes y egresados de la UPCT",
@@ -121,6 +139,18 @@
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18656FOTO-CATEDRA-AGROBANK.jpg"
   },
   {
+   "enlace": "https://www.upct.es/noticias/2026-12-14-dos-estudiantes-de-navales-muestran-su-experiencia-de-cooperacion-tecnica-internacional-en-bolivia",
+   "titulo": "Dos estudiantes de Navales muestran su experiencia de cooperación técnica internacional en Bolivia",
+   "fecha": "2026-12-14",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_1866920261215_112457.jpg",
+   "pieFoto": "El director general de Acción, Exterior y Cooperación, Juan José Almela, junto a los alumnos y el director creativo del programa. Imagen cecida por CARM.",
+   "centros": [
+    "etsino"
+   ],
+   "resumen": "Las alumnas compartieron en una jornada regional los trabajos realizados para mejorar las instalaciones de la Fundación Palliri",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_1866920261215_112457.jpg"
+  },
+  {
    "enlace": "https://www.upct.es/noticias/2026-12-14-la-upct-lleva-a-lorca-las-oportunidades-de-transferencia-a-las-empresas-de-la-idi-que-genera-la-universidad",
    "titulo": "La UPCT lleva a Lorca las oportunidades de transferencia a las empresas de la I+D+i que genera la Universidad",
    "fecha": "2026-12-14",
@@ -153,24 +183,6 @@
    ],
    "resumen": "Estudiantes del Grado de Turismo de la Universidad Politécnica de Cartagena (UPCT) han diseñado la 'Gymkana de Historias y Leyendas de Cartagena', una iniciativa que permitirá a participantes de todas las edades conocer los secretos, personajes y leyendas que esconden algunos de los rincones más emblemáticos de la ciudad.",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186538T7A7269.JPG"
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-12-12-campana-de-mecenazgo-para-impulsar-proyectos-de-la-comunidad-universitaria-con-impacto-social",
-   "titulo": "Campaña de mecenazgo para impulsar proyectos de la comunidad universitaria con impacto social",
-   "fecha": "2026-12-11",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18652DSC02358.JPG",
-   "pieFoto": "Estudiantes que acudieron a Valencia a limpiar tras la DANA de 2024 con material comprado por la UPCT.",
-   "centros": [
-    "etsia",
-    "etsii",
-    "etsit",
-    "etsino",
-    "fce",
-    "eicm",
-    "etsae"
-   ],
-   "resumen": "El Vicerrectorado de Economía y Planificación organiza un encuentro informativo el 22 de diciembre para captar propuestas que puedan financiarse mediante donaciones y micromecenazgo",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18652DSC02358.JPG"
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-11-jose-miguel-molina-premio-envasador-a-la-innovacion-agroalimentaria-",
