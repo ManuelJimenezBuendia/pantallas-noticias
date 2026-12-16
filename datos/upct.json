@@ -1,7 +1,91 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-16T02:58:45+00:00",
+ "actualizado": "2026-12-16T16:03:13+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-16-premiados-proyectos-de-emprendimiento-en-economia-circular-robotica-submarina-y-diseno-naval-de-estudiantes-y-egresados-de-la-upct",
+   "titulo": "Premiados proyectos de emprendimiento en economía circular, robótica submarina y diseño naval de estudiantes y egresados de la UPCT",
+   "fecha": "2026-12-16",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18667IMG_20261215_143410.jpg",
+   "pieFoto": "Los ganadores del concurso, junto con el jurado.",
+   "centros": [
+    "etsia",
+    "etsino"
+   ],
+   "resumen": "Una veintena de estudiantes y egresados de la Universidad Politécnica de Cartagena expusieron este martes proyectos de emprendimiento en la sexta edición del CORE Challenge UPCT, un concurso con más de dos mil euros en premios y enfocado en temáticas de salud, ciudades inteligentes, transición verde y clima y agricultura de precisión.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18667IMG_20261215_143410.jpg"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-16-la-upct-encabeza-a-las-universidades-publicas-espanolas-en-insercion-laboral-de-sus-egresados",
+   "titulo": "La UPCT encabeza a las universidades públicas españolas en inserción laboral de sus egresados",
+   "fecha": "2026-12-16",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186668T7A7413.JPG",
+   "pieFoto": "El Rector Kessler durante su intervención, hoy, en el Claustro.",
+   "centros": [],
+   "resumen": "Quienes se gradúan en la UPCT tienen mayor tasa de afiliación laboral, ocupación a jornada completa, adecuación al nivel de estudios y salario que la media del conjunto del sistema universitario",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186668T7A7413.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-16-los-espacios-de-estudio-de-la-biblioteca-abren-durante-toda-la-navidad",
+   "titulo": "Los espacios de estudio de la Biblioteca abren durante toda la Navidad",
+   "fecha": "2026-12-16",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186658T7A7420.JPG",
+   "pieFoto": "Estudiantes en la biblioteca del antiguo Cuartel de Antigones, este mes de diciembre.",
+   "centros": [
+    "fce"
+   ],
+   "resumen": "Los estudiantes universitarios podrán acceder a los espacios de estudio de CRAI Ciencia Abierta durante toda la Navidad de 8:30 a 4:00 de la madrugada. Los días laborables y fines de semana, abren las salas de Campus Muralla del Mar (Antigones) y Alfonso XIII. Pueden acceder alumnos de la UPCT, UMU, Alumni y UP4. Los estudiantes de otras universidades públicas y privadas tienen acceso con un número limitado de plazas.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186658T7A7420.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-16-navantia-explora-nuevas-vias-para-captar-talento-de-la-upct-en-ciencia-de-datos-y-ciberseguridad",
+   "titulo": "Navantia explora nuevas vías para captar talento de la UPCT en Ciencia de Datos y Ciberseguridad",
+   "fecha": "2026-12-16",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18663IMG_1073.jpg",
+   "pieFoto": "",
+   "centros": [
+    "etsit",
+    "etsino"
+   ],
+   "resumen": "Una delegación de tres representantes de Navantia ha visitado este martes la Escuela Técnica Superior de Ingeniería de Telecomunicación para conocer sus capacidades docentes e investigadoras y explorar nuevas fórmulas de colaboración que permitan atraer talento universitario a la compañía.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18663IMG_1073.jpg"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-16-el-ingeniero-de-edificacion-por-la-upct-pablo-harbour-consigue-el-primer-premio-del-coaatiemu-a-los-mejores-trabajos-academicos-en-la-region",
+   "titulo": "El ingeniero de Edificación por la UPCT Pablo Harbour consigue el primer premio del COAATIEMU a los mejores trabajos académicos en la Región",
+   "fecha": "2026-12-16",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18661dsc-3566-6b210f54171d7.jpg",
+   "pieFoto": "Pablo Harbour tras recoger su premio.",
+   "centros": [
+    "etsae"
+   ],
+   "resumen": "El Premio Regional de Calidad en la Edificación ha distinguido la rehabilitación del Pañol y la conservación del CIM",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18661dsc-3566-6b210f54171d7.jpg"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-16-el-proyecto-coool-de-la-upct-seleccionado-en-la-convocatoria-nacional-de-ayudas-a-la-difusion-arquitectonica",
+   "titulo": "El Proyecto COOOOL! de la UPCT, seleccionado en la convocatoria nacional de ayudas a la difusión arquitectónica",
+   "fecha": "2026-12-16",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_1866011378T7A9539.jpg",
+   "pieFoto": "Estudiantes exponiendo su proyecto durante la final de la última edición de la Olimpiada de Arquitectura que organiza la UPCT.",
+   "centros": [
+    "etsae"
+   ],
+   "resumen": "Ha obtenido la decimocuarta mayor puntuación de las 360 propuestas presentadas",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_1866011378T7A9539.jpg"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-16-estudiantes-de-ingenieria-mecanica-conocen-los-ultimos-proyectos-de-mecanicas-bolea-y-las-becas-de-su-catedra-en-la-upct",
+   "titulo": "Estudiantes de Ingeniería Mecánica conocen los últimos proyectos de Mecánicas Bolea y las becas de su cátedra en la UPCT",
+   "fecha": "2026-12-16",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18659IMG_0258.jpg",
+   "pieFoto": "Los estudiantes que realizaron la visita, en la sede de Mecánicas Bolea, junto al director de la cátedra, Óscar de Francisco.",
+   "centros": [
+    "etsii"
+   ],
+   "resumen": "Estudiantes de cuarto curso del Grado en Ingeniería Mecánica de la UPCT visitaron el pasado viernes las instalaciones de Mecánicas Bolea en Cartagena. La visita, que se realiza cada año como parte de la asignatura de Sistemas Avanzados de Fabricación, les permitió conocer de primera mano el trabajo del área de mecanizado y proyectos especiales.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18659IMG_0258.jpg"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-15-miguel-angel-jimenez-presidente-de-coec-y-fundador-de-jimbofresh-apadrina-la-anada-del-vino-tomas-ferro-de-tono-mas-melonero",
    "titulo": "Miguel Ángel Jiménez, presidente de COEC y fundador de JimboFresh, apadrina la añada del vino Tomás Ferro de tono más melonero",
@@ -241,16 +325,6 @@
    ],
    "resumen": "Estudiantes del Máster de Ingeniería Naval y Oceánica han tenido la oportunidad de conocer mejor el sector pesquero de la Región de Murcia gracias a la visita a la cofradía de Cartagena que han realizado acompañados de Bartolomé Navarro Nuevo, patrón mayor de la cofradía y presidente de la Federación de Cofradías de Pescadores.",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18640IMG_20261202_104402.jpg"
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-12-04-la-upct-distribuye-a-un-restaurante-de-la-palma-los-huevos-de-sus-gallinas-de-raza-autoctona-murciana",
-   "titulo": "La UPCT distribuye a un restaurante de La Palma los huevos de sus gallinas de raza autóctona murciana",
-   "fecha": "2026-12-04",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186398T7A7134.JPG",
-   "pieFoto": "Responsables del restaurante y de la UPCT hacen entrega de las primeras dos docenas en la sala de etiquetado de los huevos.",
-   "centros": [],
-   "resumen": "De clara más consistente y yema más cremosa, son ricos en omega-3 por su alimentación con subproductos agrícolas, hierbas e insectos",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186398T7A7134.JPG"
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-04-ganadores-y-ganadoras-de-los-concursos-por-el-25n-de-fotografia-podcast-relatos-y-de-la-regata-de-dragones-recogen-sus-premios",
