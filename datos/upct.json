@@ -1,7 +1,19 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-16T23:06:17+00:00",
+ "actualizado": "2026-12-17T11:44:29+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-17-kessler-destaca-el-valor-de-los-intercambios-internacionales-para-la-formacion-integral-de-los-estudiantes",
+   "titulo": "Kessler destaca el valor de los intercambios internacionales para la formación integral de los estudiantes",
+   "fecha": "2026-12-17",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18674Rector%20en%20acto%20Onda%20Cero.jpeg",
+   "pieFoto": "El Rector Kessler durante su intervención en Onda Cero, ayer.",
+   "centros": [
+    "relaciones internacionales"
+   ],
+   "resumen": "Conocer otras culturas, salir de la zona de confort y desarrollar competencias para toda la vida son algunas de las aportaciones de estas experiencias, según el rector de la UPCT",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18674Rector%20en%20acto%20Onda%20Cero.jpeg"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-12-campana-de-mecenazgo-para-impulsar-proyectos-de-la-comunidad-universitaria-con-impacto-social",
    "titulo": "Campaña de mecenazgo para impulsar proyectos de la comunidad universitaria con impacto social",
@@ -19,6 +31,40 @@
    ],
    "resumen": "El Vicerrectorado de Economía y Planificación organiza un encuentro informativo el 22 de diciembre para captar propuestas que puedan financiarse mediante donaciones y micromecenazgo",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18652DSC02358.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-16-afemar-salud-mental-recibira-los-4289-euros-de-la-decima-edicion-de-gota-a-gota",
+   "titulo": "AFEMAR Salud Mental recibirá los 4.289 euros de la décima edición de Gota a Gota",
+   "fecha": "2026-12-16",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18672DSC_0322.JPG",
+   "pieFoto": "",
+   "centros": [],
+   "resumen": "La asociación del Mar Menor ha sido elegida por los empleados adheridos a esta iniciativa solidaria, que entregará el cheque el martes 22 de diciembre en el Rectorado",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18672DSC_0322.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-16-la-upct-presenta-los-avances-de-newagromarmenor-para-impulsar-una-agricultura-mas-sostenible-en-el-entorno-del-mar-menor",
+   "titulo": "La UPCT presenta los avances de NEWAGROMARMENOR para impulsar una agricultura más sostenible en el entorno del Mar Menor",
+   "fecha": "2026-12-16",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18671Presentacion%20CIFEA.png",
+   "pieFoto": "Imagen de la jornada, celebrada en las instalaciones de CIFEA.",
+   "centros": [
+    "etsia"
+   ],
+   "resumen": "Unos 50 profesionales, investigadores y técnicos conocieron en el CIFEA de Torre Pacheco nuevas soluciones para optimizar el uso del agua, recuperar los suelos y mejorar la protección de los cultivos",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18671Presentacion%20CIFEA.png"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-16-primer-intercambio-con-la-universidad-politecnica-de-coimbra-dedicado-a-ciudades-sostenibles",
+   "titulo": "Primer intercambio con la Universidad Politécnica de Coimbra dedicado a ciudades sostenibles",
+   "fecha": "2026-12-16",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18670Web_Opcion_B_1920x1080%20%282%29.jpg",
+   "pieFoto": "",
+   "centros": [
+    "etsae"
+   ],
+   "resumen": "Dos estudiantes de la institución portuguesa han desarrollado propuestas de TFM sobre calidad acústica de los espacios públicos y participación ciudadana en proyectos urbanos, en el marco de la colaboración con investigadoras de la UPCT",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18670Web_Opcion_B_1920x1080%20%282%29.jpg"
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-16-premiados-proyectos-de-emprendimiento-en-economia-circular-robotica-submarina-y-diseno-naval-de-estudiantes-y-egresados-de-la-upct",
