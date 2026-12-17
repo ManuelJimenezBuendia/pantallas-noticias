@@ -1,7 +1,19 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-17T11:44:29+00:00",
+ "actualizado": "2026-12-17T17:56:49+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-17-estudiantes-de-ingenieria-de-diseno-industrial-y-desarrollo-de-producto-visitan-talasur",
+   "titulo": "Estudiantes de Ingeniería de Diseño Industrial y Desarrollo de Producto visitan Talasur",
+   "fecha": "2026-12-17",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18676Talasur_UPCT%202026-12-17%20at%2012.34.46.jpeg",
+   "pieFoto": "",
+   "centros": [
+    "etsii"
+   ],
+   "resumen": "Estudiantes de cuarto curso del Grado en Ingeniería de Diseño Industrial y Desarrollo de Producto han visitado hoy las instalaciones de Talasur Group, empresa especializada en el diseño, construcción y equipamiento de proyectos integrales de interiorismo.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18676Talasur_UPCT%202026-12-17%20at%2012.34.46.jpeg"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-17-kessler-destaca-el-valor-de-los-intercambios-internacionales-para-la-formacion-integral-de-los-estudiantes",
    "titulo": "Kessler destaca el valor de los intercambios internacionales para la formación integral de los estudiantes",
