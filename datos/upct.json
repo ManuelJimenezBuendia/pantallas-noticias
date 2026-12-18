@@ -1,7 +1,45 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-17T17:56:49+00:00",
+ "actualizado": "2026-12-18T11:25:36+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-18-la-upct-impulsa-con-10000-euros-proyectos-de-investigacion-en-colaboracion-con-las-politecnicas-de-eut",
+   "titulo": "La UPCT impulsa con 10.000 euros proyectos de investigación en colaboración con las politécnicas de EUt+",
+   "fecha": "2026-12-18",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18679DSC06753.JPG",
+   "pieFoto": "El Equipo Rectoral durante el Consejo de Gobierno de esta mañana.",
+   "centros": [],
+   "resumen": "El Consejo de Gobierno de la Universidad Politécnica de Cartagena ha aprobado hoy un programa de ayuda para proyectos colaborativos de investigación en el seno de la European University of Technology (EUt+), el consorcio de politécnicas europeas del que forma parte la UPCT.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18679DSC06753.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-18-la-nueva-herramienta-integrada-de-diseno-institucional--heidi--facilita-homogeneizar-la-comunicacion-visual-de-la-upct",
+   "titulo": "La nueva Herramienta Integrada de Diseño Institucional (HEIDI) facilita homogeneizar la comunicación visual de la UPCT",
+   "fecha": "2026-12-18",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186788T7A7313.JPG",
+   "pieFoto": "El vicerrector Manuel Ródenas durante una de las sesiones de formación sobre HEIDI.",
+   "centros": [],
+   "resumen": "Medio centenar de miembros del personal se han formado esta semana en el uso de la nueva Herramienta Integrada de Diseño Institucional (HEIDI), creada por el Vicerrectorado de Internacionalización, Promoción y Universidad Europea y accesible mediante autenticación en el portal web de la Universidad Politécnica de Cartagena.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186788T7A7313.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-18-la-asociacion-de-jovenes-investigadores-de-cartagena-renueva-su-junta-directiva",
+   "titulo": "La Asociación de Jóvenes Investigadores de Cartagena renueva su junta directiva",
+   "fecha": "2026-12-18",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18677AJICT%202026.jpg",
+   "pieFoto": "Imagen de la nueva junta directiva de AJICT.",
+   "centros": [
+    "etsia",
+    "etsii",
+    "etsit",
+    "etsino",
+    "fce",
+    "eicm",
+    "etsae"
+   ],
+   "resumen": "La doctoranda de la UPCT Karina de la Rosa Durán preside el equipo, integrado por doce miembros",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18677AJICT%202026.jpg"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-17-estudiantes-de-ingenieria-de-diseno-industrial-y-desarrollo-de-producto-visitan-talasur",
    "titulo": "Estudiantes de Ingeniería de Diseño Industrial y Desarrollo de Producto visitan Talasur",
@@ -207,16 +245,6 @@
    ],
    "resumen": "Las alumnas compartieron en una jornada regional los trabajos realizados para mejorar las instalaciones de la Fundación Palliri",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_1866920261215_112457.jpg"
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-12-14-la-upct-lleva-a-lorca-las-oportunidades-de-transferencia-a-las-empresas-de-la-idi-que-genera-la-universidad",
-   "titulo": "La UPCT lleva a Lorca las oportunidades de transferencia a las empresas de la I+D+i que genera la Universidad",
-   "fecha": "2026-12-14",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18655DSC06714.JPG",
-   "pieFoto": "Asistentes a la mesa de consulta sobre el Libro Blanco de la Transferencia, hoy en la sede de CECLOR.",
-   "centros": [],
-   "resumen": "La Universidad Politécnica de Cartagena ha celebrado este lunes en la sede de la Confederación Comarcal de Organizaciones Empresariales de Lorca (CECLOR) la segunda mesa de consulta para la elaboración de su libro blanco de la Transferencia, en una jornada que ha combinado el debate entre empresarios e investigadores con ponencias sobre las ventajas fiscales de la inversión en I+D+i y proyectos de referencia como los que impulsan Repsol y las empresas agrupadas en la Fundación Isaac Peral.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18655DSC06714.JPG"
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-15-upct-y-grupo-huertas-colaboran-en-movilidad-sostenible-y-oportunidades-academicas-y-laborales",
