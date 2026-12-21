@@ -1,7 +1,57 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-18T17:44:45+00:00",
+ "actualizado": "2026-12-21T13:07:30+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-21-jose-isidro-ibarra-bastida-toma-posesion-como-vocal-del-consejo-social-de-la-upct",
+   "titulo": "José Isidro Ibarra Bastida toma posesión como vocal del Consejo Social de la UPCT",
+   "fecha": "2026-12-21",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186848T7A7517.JPG",
+   "pieFoto": "Ibarra Bastida, en el centro, durante su toma de posesión junto a la secretaria y el presidente del Consejo Social.",
+   "centros": [],
+   "resumen": "José Ibarra Bastida, secretario de Comunicación y Cultura de CCOO Región de Murcia, ha tomado hoy posesión como vocal del Consejo Social de la Universidad Politécnica de Cartagena (UPCT), en sustitución de Enrique Bruna.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186848T7A7517.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-21-conmemoracion-del-decimo-aniversario-de-la-catedra-de-medio-ambiente-con-30-proyectos-financiados",
+   "titulo": "Conmemoración del décimo aniversario de la Cátedra de Medio Ambiente, con 30 proyectos financiados",
+   "fecha": "2026-12-21",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186838T7A7504.JPG",
+   "pieFoto": "De izquierda a derecha: Baixauli, Hernández y Kessler, durante el acto celebrado en la APC.",
+   "centros": [],
+   "resumen": "Autoridad Portuaria de Cartagena, UPCT y UMU han presentado un libro sobre su colaboración científica",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186838T7A7504.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-23-la-upct-multiplica-sus-becas-y-ayudas-para-estudiantes-e-inicia-la-transformacion-del-campus-de-alfonso-xiii-en-su-presupuesto-de-2027",
+   "titulo": "La UPCT multiplica sus becas y ayudas para estudiantes e inicia la transformación del Campus de Alfonso XIII en su presupuesto de 2027",
+   "fecha": "2026-12-21",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18682DSC06761.JPG",
+   "pieFoto": "La vicerrectora de Economía y Planificación, Mari Luz Maté, explicando el Plan Anual de Contrataciones, hoy en el Consejo Social.",
+   "centros": [
+    "etsia",
+    "etsii",
+    "etsit",
+    "etsino",
+    "fce",
+    "eicm",
+    "etsae"
+   ],
+   "resumen": "Las cuentas, de 89,66 millones, destinan 14 de cada 100 euros a inversión para renovar el edificio central, laboratorios y aulas",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18682DSC06761.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-18-estudiantes-de-diseno-industrial-presentan-sus-trabajos-de-investigacion-en-el-ceeic",
+   "titulo": "Estudiantes de Diseño Industrial presentan sus trabajos de investigación en el CEEIC",
+   "fecha": "2026-12-18",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18681PXL_20261217_110153805.jpg",
+   "pieFoto": "Los estudiantes, en el CEEIC.",
+   "centros": [
+    "etsii"
+   ],
+   "resumen": "El alumnado ha visitado también las instalaciones de DRÓNICA y ha participado en una entrega de premios inspirados en la Nueva Bauhaus Europea",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18681PXL_20261217_110153805.jpg"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-18-estudiantes-y-personal-exhiben-lo-aprendido-en-el-taller-de-cajon-flamenco-y-el-aula-de-cine",
    "titulo": "Estudiantes y personal exhiben lo aprendido en el taller de cajón flamenco y el aula de cine",
@@ -221,16 +271,6 @@
    ],
    "resumen": "La Universidad Politécnica de Cartagena ha presentado este mediodía la nueva añada de su vino Tomás Ferro, elaborado con uva merseguera, autóctona del Campo de Cartagena. El padrino de la producción de este año ha sido el nuevo presidente de COEC, Miguel Ángel Jiménez, fundador de la empresa hortofrutícola JimboFresh e ingeniero por la UPCT.",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186588T7A7390.JPG"
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-12-15-el-escultor-juan-jose-quiros-instala-en-el-rectorado-un-belen-con-piezas-unicas-y-centenarias",
-   "titulo": "El escultor Juan José Quirós instala en el Rectorado un belén con piezas únicas y centenarias",
-   "fecha": "2026-12-15",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18657DSC06740.JPG",
-   "pieFoto": "Juan José Quirós tras montar el belén en el Rectorado.",
-   "centros": [],
-   "resumen": "La entrada principal al Rectorado de la Universidad Politécnica de Cartagena exhibe desde este lunes un belén montado por el escultor Juan José Quirós con piezas únicas y centenarias de su colección particular.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18657DSC06740.JPG"
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-15-la-doctora-por-la-upct-susana-zapata-gana-el-accesit-del-premio-nacional-a-la-mejor-tesis-de-la-catedra-agrobank-",
