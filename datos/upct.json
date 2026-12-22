@@ -1,7 +1,51 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-21T13:07:30+00:00",
+ "actualizado": "2026-12-22T12:46:14+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-22-aneca-explica-en-la-upct-la-nueva-acreditacion-de-profesores-y-la-convocatoria-de-sexenios-2026-en-una-jornada-informativa-el-15-de-enero",
+   "titulo": "ANECA explica en la UPCT la nueva acreditación de profesores y la convocatoria de sexenios 2026 en una jornada informativa el 15 de enero",
+   "fecha": "2026-12-22",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_1868911298T7A8405.jpg",
+   "pieFoto": "Profesores de la UPCT que tomaron posesión este año de sus cargos como catedráticos, titulares de universidad o profesorado permanente laboral.",
+   "centros": [],
+   "resumen": "La directora de la División de Evaluación de Profesorado de ANECA, Susana Quicios Molina, acudirá el próximo 15 de enero a la Universidad Politécnica de Cartagena (UPCT) para explicar el nuevo marco de acreditación de Profesor/a Permanente Laboral en ACADEMIA, tras el fin del programa PEP.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_1868911298T7A8405.jpg"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-22-la-upct-presenta-su-nueva-plataforma-de-mecenazgo-para-impulsar-proyectos-con-impacto-social",
+   "titulo": "La UPCT presenta su nueva plataforma de mecenazgo para impulsar proyectos con impacto social",
+   "fecha": "2026-12-22",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186878T7A7560.JPG",
+   "pieFoto": "La vicerrectora de Economía y Planificación, Mari Luz Maté, presentando la iniciativa.",
+   "centros": [],
+   "resumen": "El Vicerrectorado de Economía y Planificación ha presentado esta mañana una nueva nueva iniciativa de mecenazgo y micromecenazgo para hacer realidad proyectos con impacto social de la comunidad universitaria. Para darla a conocer, se ha organizado un encuentro informativo dirigido a estudiantes, profesorado y PTGAS con proyectos de impacto social necesitados de financiación.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186878T7A7560.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-22-los-casi-4300-de-la-decima-edicion-del-gota-a-gota-ayudaran-a-afemar-a-equipar-una-vivienda-tutelada",
+   "titulo": "Los casi 4.300€ de la décima edición del Gota a Gota ayudarán a AFEMAR a equipar una vivienda tutelada",
+   "fecha": "2026-12-22",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186868T7A7552.JPG",
+   "pieFoto": "El presidente de AFEMAR y el Rector, con el cheque con la recaudación del Gota a Gota de 2026, junto con trabajadores de la UPCT.",
+   "centros": [],
+   "resumen": "Los trabajadores de la UPCT que participan en la iniciativa solidaria ‘Gota a Gota’, encabezados por el Rector, Mathieu Kessler, han entregado esta mañana a la asociación AFEMAR Salud Mental y TEA de la comarca del Mar Menor el cheque con los 4.289 euros recaudados este año.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186868T7A7552.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-22-las-escuelas-de-agronomos-industriales-y-teleco-ademas-del-rectorado-y-el-eldi-abren-en-horario-de-manana-los-dias-laborables-de-esta-navidad",
+   "titulo": "Las escuelas de Agrónomos, Industriales y Teleco, además del Rectorado y el ELDI, abren en horario de mañana los días laborables de esta Navidad",
+   "fecha": "2026-12-22",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18685Registro%20general%20con%20belen%20en%20mesa.JPG",
+   "pieFoto": "El registro del Rectorado estará abierto el día 30 de 9 a 14 horas.",
+   "centros": [
+    "etsia",
+    "etsii",
+    "etsit"
+   ],
+   "resumen": "El Consejo de Gobierno del pasado viernes aprobó el cierre parcial de edificios de la UPCT durante el periodo no lectivo por las fiestas de Navidad.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18685Registro%20general%20con%20belen%20en%20mesa.JPG"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-21-jose-isidro-ibarra-bastida-toma-posesion-como-vocal-del-consejo-social-de-la-upct",
    "titulo": "José Isidro Ibarra Bastida toma posesión como vocal del Consejo Social de la UPCT",
