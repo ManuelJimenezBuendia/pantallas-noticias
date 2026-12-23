@@ -1,7 +1,19 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-22T12:46:14+00:00",
+ "actualizado": "2026-12-23T00:32:17+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-11-estudiantes-de-ingenieria-biomedica-visitan-el-centro-de-simulacion-clinica-avanzada-del-rosell",
+   "titulo": "Estudiantes de Ingeniería Biomédica visitan el Centro de Simulación Clínica Avanzada del Rosell",
+   "fecha": "2026-12-23",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18650Inubando_5_IMG_20261210_122304.jpg",
+   "pieFoto": "Un estudiante realiza una práctica de intubación con un maniquí.",
+   "centros": [
+    "etsii"
+   ],
+   "resumen": "Estudiantes de cuarto curso del Grado en Ingeniería Biomédica (GIB) de la UPCT visitaron este jueves el Centro de Simulación Clínica Avanzada (CSCA) del Hospital General Universitario Santa María del Rosell, como una actividad de la asignatura Equipos para Diagnóstico, Monitorización y Terapia.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18650Inubando_5_IMG_20261210_122304.jpg"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-22-aneca-explica-en-la-upct-la-nueva-acreditacion-de-profesores-y-la-convocatoria-de-sexenios-2026-en-una-jornada-informativa-el-15-de-enero",
    "titulo": "ANECA explica en la UPCT la nueva acreditación de profesores y la convocatoria de sexenios 2026 en una jornada informativa el 15 de enero",
@@ -234,16 +246,6 @@
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18667IMG_20261215_143410.jpg"
   },
   {
-   "enlace": "https://www.upct.es/noticias/2026-12-16-la-upct-encabeza-a-las-universidades-publicas-espanolas-en-insercion-laboral-de-sus-egresados",
-   "titulo": "La UPCT encabeza a las universidades públicas españolas en inserción laboral de sus egresados",
-   "fecha": "2026-12-16",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186668T7A7413.JPG",
-   "pieFoto": "El Rector Kessler durante su intervención, hoy, en el Claustro.",
-   "centros": [],
-   "resumen": "Quienes se gradúan en la UPCT tienen mayor tasa de afiliación laboral, ocupación a jornada completa, adecuación al nivel de estudios y salario que la media del conjunto del sistema universitario",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186668T7A7413.JPG"
-  },
-  {
    "enlace": "https://www.upct.es/noticias/2026-12-16-los-espacios-de-estudio-de-la-biblioteca-abren-durante-toda-la-navidad",
    "titulo": "Los espacios de estudio de la Biblioteca abren durante toda la Navidad",
    "fecha": "2026-12-16",
@@ -375,18 +377,6 @@
    ],
    "resumen": "La multinacional de fabricación de envases y embalajes Sonoco, que cuenta en la Región con instalaciones en Torres de Cotillas de la antigua Mivisa, ha entregado este miércoles uno de sus Premios Envasador al docente e investigador de la UPCT José Miguel Molina, director de la Escuela de Ingeniería Agronómica de la Universidad Politécnica de Cartagena.",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18651e10bc69a-d687-4ed7-9373-6741ca9c2121.jpg"
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-12-11-estudiantes-de-ingenieria-biomedica-visitan-el-centro-de-simulacion-clinica-avanzada-del-rosell",
-   "titulo": "Estudiantes de Ingeniería Biomédica visitan el Centro de Simulación Clínica Avanzada del Rosell",
-   "fecha": "2026-12-11",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18650Inubando_5_IMG_20261210_122304.jpg",
-   "pieFoto": "Un estudiante realiza una práctica de intubación con un maniquí.",
-   "centros": [
-    "etsii"
-   ],
-   "resumen": "Estudiantes de cuarto curso del Grado en Ingeniería Biomédica (GIB) de la UPCT visitaron este jueves el Centro de Simulación Clínica Avanzada (CSCA) del Hospital General Universitario Santa María del Rosell, como una actividad de la asignatura Equipos para Diagnóstico, Monitorización y Terapia.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18650Inubando_5_IMG_20261210_122304.jpg"
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-10-la-upct-renueva-su-web-priorizando-la-funcionalidad-el-rendimiento-y-la-accesibilidad",
