@@ -1,7 +1,57 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-23T00:32:17+00:00",
+ "actualizado": "2026-12-23T12:24:54+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-24-de-medir-la-glucosa-sin-pinchazos-a-cultivar-en-marte-las-cinco-historias-de-la-upct-mas-leidas-en-2026",
+   "titulo": "De medir la glucosa sin pinchazos a cultivar en Marte: las cinco historias de la UPCT más leídas en 2026",
+   "fecha": "2026-12-23",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18694img_18332original-31D1B19C-EA61-4CB6-AC8F-553E8B02306A.jpeg",
+   "pieFoto": "La historia de Victoria López es la noticia que más interés ha suscitado entre los lectores de upct.es",
+   "centros": [
+    "etsia",
+    "etsii",
+    "etsit",
+    "etsino",
+    "fce",
+    "eicm",
+    "etsae"
+   ],
+   "resumen": "La investigación biomédica, las recompensas por compartir coche y un proyecto de la NASA encabezan las informaciones más consultadas en la web de la Universidad",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18694img_18332original-31D1B19C-EA61-4CB6-AC8F-553E8B02306A.jpeg"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-23-estudiantes-de-la-upct-prospectan-la-utilidad-industrial-de-la-ia-fisica-de-los-robots-humanoides",
+   "titulo": "Estudiantes de la UPCT testan la utilidad industrial de la 'IA física' de los robots humanoides",
+   "fecha": "2026-12-23",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_1869120261222_0024.JPG",
+   "pieFoto": "Tres de los becarios tecnológicos del Vicerrectorado de Estudiantes, con el robot humanoide en primer término.",
+   "centros": [
+    "etsii",
+    "etsit"
+   ],
+   "resumen": "Varias empresas se han interesado por lanzar retos al alumnado de la Politécnica para probar esta tecnología en sus instalaciones",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_1869120261222_0024.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-23-el-foro-de-empleo-de-2027-se-celebrara-en-los-tres-campus-de-la-upct-",
+   "titulo": "El Foro de Empleo de 2027 se celebrará en febrero en los tres campus de la UPCT",
+   "fecha": "2026-12-23",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186908T7A7919.JPG",
+   "pieFoto": "Asistentes a la edición de 2026 del Foro de Empleo.",
+   "centros": [
+    "etsia",
+    "etsii",
+    "etsit",
+    "etsino",
+    "fce",
+    "eicm",
+    "etsae",
+    "empleo y empresas"
+   ],
+   "resumen": "El Foro de Empleo de 2027 se celebrará en los tres campus de la UPCT",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186908T7A7919.JPG"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-11-estudiantes-de-ingenieria-biomedica-visitan-el-centro-de-simulacion-clinica-avanzada-del-rosell",
    "titulo": "Estudiantes de Ingeniería Biomédica visitan el Centro de Simulación Clínica Avanzada del Rosell",
