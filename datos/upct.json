@@ -1,7 +1,20 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-23T12:24:54+00:00",
+ "actualizado": "2026-12-24T00:27:56+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-24-una-tesis-de-la-upct-revela-que-digitalizar-las-empresas-navales-no-basta-para-mejorar-su-competitividad",
+   "titulo": "Una tesis de la UPCT revela que digitalizar las empresas navales no basta para mejorar su competitividad",
+   "fecha": "2026-12-24",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186928T7A7045.JPG",
+   "pieFoto": "Carlota Gómez Agrelo, antes de comenzar la defensa de su tesis.",
+   "centros": [
+    "etsino",
+    "fce"
+   ],
+   "resumen": "La investigación de Carlota Gómez Agrelo, basada en 102 encuestas a profesionales del sector, destaca la importancia de combinar tecnología, gestión del talento y descarbonización.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186928T7A7045.JPG"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-24-de-medir-la-glucosa-sin-pinchazos-a-cultivar-en-marte-las-cinco-historias-de-la-upct-mas-leidas-en-2026",
    "titulo": "De medir la glucosa sin pinchazos a cultivar en Marte: las cinco historias de la UPCT más leídas en 2026",
@@ -247,16 +260,6 @@
    ],
    "resumen": "El Vicerrectorado de Economía y Planificación organiza un encuentro informativo el 22 de diciembre para captar propuestas que puedan financiarse mediante donaciones y micromecenazgo",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18652DSC02358.JPG"
-  },
-  {
-   "enlace": "https://www.upct.es/noticias/2026-12-16-afemar-salud-mental-recibira-los-4289-euros-de-la-decima-edicion-de-gota-a-gota",
-   "titulo": "AFEMAR Salud Mental recibirá los 4.289 euros de la décima edición de Gota a Gota",
-   "fecha": "2026-12-16",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18672DSC_0322.JPG",
-   "pieFoto": "",
-   "centros": [],
-   "resumen": "La asociación del Mar Menor ha sido elegida por los empleados adheridos a esta iniciativa solidaria, que entregará el cheque el martes 22 de diciembre en el Rectorado",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18672DSC_0322.JPG"
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-16-la-upct-presenta-los-avances-de-newagromarmenor-para-impulsar-una-agricultura-mas-sostenible-en-el-entorno-del-mar-menor",
