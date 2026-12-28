@@ -1,7 +1,30 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-25T12:19:53+00:00",
+ "actualizado": "2026-12-28T14:27:34+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-28-anuario-2026",
+   "titulo": "Anuario 2026",
+   "fecha": "2026-12-28",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18697portada%20web.jpg",
+   "pieFoto": "Portada del Anuario 2026, con imagen de la Apertura de Curso presidida por el Rey.",
+   "centros": [],
+   "resumen": "Resumen interactivo de las noticias publicadas durante el año por el Servicio de Comunicación",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18697portada%20web.jpg"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-28-emplean-residuos-agroindustriales-para-limpiar-aguas-cargadas-de-nitratos",
+   "titulo": "Emplean residuos agroindustriales para limpiar aguas cargadas de nitratos",
+   "fecha": "2026-12-28",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186938T7A6687.JPG",
+   "pieFoto": "Ricardo Martínez Vives, en un laboratorio de la UPCT, con residuos agroalimentarios que retienen el nitrógeno lixiviado.",
+   "centros": [
+    "etsia",
+    "eicm"
+   ],
+   "resumen": "La tesis de Ricardo Martínez Vives en la UPCT usa huesos de aceituna y restos cítricos y de alcachofa para retener nitrógeno lixiviado y convertir los desechos en abono",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186938T7A6687.JPG"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-24-una-tesis-de-la-upct-revela-que-digitalizar-las-empresas-navales-no-basta-para-mejorar-su-competitividad",
    "titulo": "Una tesis de la UPCT revela que digitalizar las empresas navales no basta para mejorar su competitividad",
