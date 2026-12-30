@@ -1,7 +1,19 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-28T14:27:34+00:00",
+ "actualizado": "2026-12-30T12:55:12+00:00",
  "noticias": [
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-30-un-ingeniero-por-la-upct-crea-la-web-rehomly-para-adopcion-gratuita-de-perros-y-gatos",
+   "titulo": "Un ingeniero por la UPCT crea la web Rehomly para adopción gratuita de perros y gatos",
+   "fecha": "2026-12-30",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_18696Rehomly-Terraza.png",
+   "pieFoto": "Francisco Gálvez, con su mascota y una imagen de la app que está ultimando.",
+   "centros": [
+    "etsit"
+   ],
+   "resumen": "Francisco Gálvez, titulado en Sistemas de Telecomunicación, anima a las protectoras a centralizar sus publicaciones para facilitar la acogida",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18696Rehomly-Terraza.png"
+  },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-28-anuario-2026",
    "titulo": "Anuario 2026",
