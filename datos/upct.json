@@ -1,6 +1,6 @@
 {
  "fuente": "https://www.upct.es/destacados/noticias.php?ubicacion=general&op=2",
- "actualizado": "2026-12-30T12:55:12+00:00",
+ "actualizado": "2027-01-01T13:44:28+00:00",
  "noticias": [
   {
    "enlace": "https://www.upct.es/noticias/2026-12-30-un-ingeniero-por-la-upct-crea-la-web-rehomly-para-adopcion-gratuita-de-perros-y-gatos",
@@ -157,16 +157,6 @@
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_18685Registro%20general%20con%20belen%20en%20mesa.JPG"
   },
   {
-   "enlace": "https://www.upct.es/noticias/2026-12-21-jose-isidro-ibarra-bastida-toma-posesion-como-vocal-del-consejo-social-de-la-upct",
-   "titulo": "José Isidro Ibarra Bastida toma posesión como vocal del Consejo Social de la UPCT",
-   "fecha": "2026-12-21",
-   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186848T7A7517.JPG",
-   "pieFoto": "Ibarra Bastida, en el centro, durante su toma de posesión junto a la secretaria y el presidente del Consejo Social.",
-   "centros": [],
-   "resumen": "José Ibarra Bastida, secretario de Comunicación y Cultura de CCOO Región de Murcia, ha tomado hoy posesión como vocal del Consejo Social de la Universidad Politécnica de Cartagena (UPCT), en sustitución de Enrique Bruna.",
-   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186848T7A7517.JPG"
-  },
-  {
    "enlace": "https://www.upct.es/noticias/2026-12-21-conmemoracion-del-decimo-aniversario-de-la-catedra-de-medio-ambiente-con-30-proyectos-financiados",
    "titulo": "Conmemoración del décimo aniversario de la Cátedra de Medio Ambiente, con 30 proyectos financiados",
    "fecha": "2026-12-21",
@@ -175,6 +165,16 @@
    "centros": [],
    "resumen": "Autoridad Portuaria de Cartagena, UPCT y UMU han presentado un libro sobre su colaboración científica",
    "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186838T7A7504.JPG"
+  },
+  {
+   "enlace": "https://www.upct.es/noticias/2026-12-21-jose-isidro-ibarra-bastida-toma-posesion-como-vocal-del-consejo-social-de-la-upct",
+   "titulo": "José Isidro Ibarra Bastida toma posesión como vocal del Consejo Social de la UPCT",
+   "fecha": "2026-12-21",
+   "foto": "https://www.upct.es/contenido/destacados/imagenes/img_186848T7A7517.JPG",
+   "pieFoto": "Ibarra Bastida, en el centro, durante su toma de posesión junto a la secretaria y el presidente del Consejo Social.",
+   "centros": [],
+   "resumen": "José Ibarra Bastida, secretario de Comunicación y Cultura de CCOO Región de Murcia, ha tomado hoy posesión como vocal del Consejo Social de la Universidad Politécnica de Cartagena (UPCT), en sustitución de Enrique Bruna.",
+   "fotoMediana": "https://www.upct.es/contenido/destacados/imagenes_medianas/img_186848T7A7517.JPG"
   },
   {
    "enlace": "https://www.upct.es/noticias/2026-12-23-la-upct-multiplica-sus-becas-y-ayudas-para-estudiantes-e-inicia-la-transformacion-del-campus-de-alfonso-xiii-en-su-presupuesto-de-2027",
